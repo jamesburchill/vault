@@ -1,6 +1,6 @@
 ---
-title: The Vault | Essays and Field Notes by James Burchill
-description: Essays, field notes and practical guides by James Burchill on business, technology and judgement. Explore the writing, resources and reading paths.
+title: The Vault | Field Notes by James Burchill
+description: Field notes from building intelligent business systems. James Burchill explores software, automation and the decisions people still need to make.
 featured_image: /assets/vault-social-2026-11-17.png
 featured_image_alt: "The Vault by James Burchill. Essays and field notes."
 permalink: /
@@ -10,60 +10,51 @@ permalink: /
   <img src="/assets/theVault.png" alt="The Vault" width="400" height="150">
 </div>
 
-# Business, Technology and Better Judgement
+# Field Notes from Building Intelligent Business Systems
 
-Essays, field notes, and practical guides on business, technology, and better judgement—how things work, where assumptions break down, and what deserves attention.
-
-I’m [James Burchill](https://jamesburchill.com/), systems architect, CTO, and bestselling author. I write from experience building companies, leading engineering teams, developing software, and turning complex problems into working solutions.
-
-A recurring theme is drift: the gap between what we intend and what happens. I explore how to notice meaningful change, question assumptions, and respond with enough context and time to act.
+I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepreneur and author. I build software and run businesses. This is where I write about the decisions I had to make, what surprised me and what I’d do differently next time.
 
 <p class="button-row">
-  <a class="md-button md-button--primary" href="/reading-paths/">Find a reading path</a>
-  <a class="md-button" href="/content/">Browse the writing</a>
-  <a class="md-button" href="/about/">About the Vault</a>
+  <a class="md-button md-button--primary" href="/field-notes/">Read the field notes</a>
+  <a class="md-button" href="/reading-paths/">Start with a question</a>
 </p>
 
-## Start with Your Interest
+## What I’m Exploring Now
 
-- [Building with AI](/reading-paths/#building-with-ai) -- From a working prototype to systems with clear boundaries and human control.
-- [Architecture and Operations](/reading-paths/#architecture-and-operations) -- Decisions that make software easier to maintain, recover, and trust.
-- [Business and Product](/reading-paths/#business-and-product) -- Useful products, sustainable operations, and choices that respect customers.
-- [Writing and Judgement](/reading-paths/#writing-and-judgment) -- Making ideas clearer, inspecting evidence, and recognizing patterns.
+- [Could I take Tuesday off?](/content/2026/12/building-my-first-programmable-business/) Which decisions could the business make while I’m out for breakfast?
+- [How do you spot something that didn’t happen?](/content/2026/12/drift-as-a-trigger-for-action/) A customer sent a receipt ten minutes ago. Where’s the spreadsheet entry?
+- [How much authority should an AI assistant have?](/content/2026/12/who-gives-an-autonomous-business-permission/) A $20 credit is a surprisingly good place to start.
 
-For the deeper systems theme, explore [Governing Intelligent Systems](/governing-intelligent-systems/).
-
-## Selected Starting Points
-
-- [By Inches](/content/2026/05/by-inches/) -- A personal introduction to the way small exceptions change a system’s direction.
-- [AI Can Generate Software. Reality Still Gets A Vote.](/content/2026/05/ai-can-generate-software-reality-still-gets-a-vote/) -- Why easier building makes practical review more valuable.
-- [Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/) — How a $20 credit exposes the decisions hidden in a simple instruction.
-- [Why We Don’t Build Custom Operating Systems](/content/2026/07/why-we-dont-build-custom-operating-systems/) -- An engineering choice explained through its consequences for customers.
-
-## Recent Writing
-
-This is an evolving collection of essays and field notes, published when there is something useful to add. Dates below are original publication dates; substantive revisions are noted in the articles.
+## Latest Writing
 
 {% for item in collections.vaultContent.slice(0, 3) %}
-- [{{ item.data.title or item.fileSlug }}]({{ item.url }}){% if item.data.date %} -- {{ item.data.date | readableDate }}{% endif %}{% if item.data | summary %}<br>
-  {{ item.data | summary }}{% endif %}
-{% else %}
-No content has been published yet.
+- [{{ item.data.title }}]({{ item.url }})<br>
+  <small>{{ (item.data | formatFor).name }} · {{ item.data.date | readableDate }}</small><br>
+  {{ item.data | summary }}
 {% endfor %}
 
-[Browse all writing](/content/), or explore [Books & Resources](/books-resources/) for a free illustrated book, learning materials and practical tools.
+[Browse all writing by date or format](/content/)
 
-## The Deeper Framework
+## Explore by Subject
 
-The Vault is the broader collection of my writing. [Because Drift Happens](https://becausedrifthappens.com/) develops the drift doctrine and framework; [Governing Intelligent Systems](/governing-intelligent-systems/) is its technical reading guide within the Vault.
+<nav class="browse-links" aria-label="Subjects">{% for subject in subjects %}<a href="/subjects/{{ subject.id }}/">{{ subject.title }}</a>{% endfor %}</nav>
 
-## From Ideas to Practical Work
+## Featured Collections
 
-Through [James Media Group](https://jamesmediagroup.ca/), I apply the same thinking to consulting, custom software, automation, monitoring, and implementation. Bring a problem to investigate or a defined project to deliver.
+- [The Programmable Business](https://theprogrammablebusiness.com/#essays) — Ten essays about taking the decisions in an owner’s head and writing them down precisely enough to run a business.
+- [Because Drift Happens](https://becausedrifthappens.com/) — How small exceptions become the way things work. [Governing Intelligent Systems](/governing-intelligent-systems/) takes the idea into software.
+- [Inside the Architecture](/content/2026/07/why-deployment-should-be-boring/) — Seven engineering decisions and what they mean for the people who depend on them.
 
-My product work explores different ways to keep commitments, conditions, and follow-through in view:
+## From the Workbench
 
-- [Driftinel](https://driftinel.com/) helps identify slipping commitments in approved email accounts, with supporting messages to guide follow-up. Access is by invitation; it is not generally available.
-- [Telemetry Sentinel](https://telemetrysentinel.com/) offers tailored remote monitoring proposals for environmental conditions, device telemetry, power, and signals that go quiet.
+[RememberThis.Email](/projects/#rememberthis) and [Bookkeeper Bound](/projects/#bookkeeper-bound) both start with a forwarded email. One gives you a reminder. The other gives you a spreadsheet entry.
+
+[Driftinel](/projects/#driftinel) and [Telemetry Sentinel](/projects/#telemetry) tackle a different problem. How soon would you know if a promise went unfulfilled or a device stopped reporting?
+
+[Explore the projects and the writing behind them](/projects/)
+
+## Work With Me
+
+If your business has outgrown its systems, [see how I can help through James Media Group](https://jamesmediagroup.ca/services/).
 
 {% include "follow.njk" %}

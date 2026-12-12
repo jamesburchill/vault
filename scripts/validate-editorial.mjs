@@ -48,7 +48,7 @@ for (const item of index) {
   assert.equal(meta.includes('Revised'), !!body.date_modified);
   if (body.date_modified) assert.ok(meta.includes(`datetime="${body.date_modified}"`));
   assert.ok(html.includes('View source Markdown') && html.includes('Verified Provenance'));
-  assert.ok(!html.includes('Get new essays and field notes by email.'));
+  assert.equal(html.includes('Get new essays and field notes by email.'), Boolean(process.env.VAULT_SUBSCRIBE_URL));
   assert.ok(html.includes('Follow new writing by RSS'));
   assert.ok(rss.includes(item.url));
   const excludedFromSitemap = /^sitemap: false$/m.test(fs.readFileSync(item.source_path, 'utf8'));
@@ -66,7 +66,7 @@ for (const item of index) {
   }
 }
 for (const [url, count] of [['/', 3], ['/content/', 6]]) {
-  const recent = page(url).split('<h2>Recent Writing</h2>')[1].split(/<h2/)[0];
+  const recent = page(url).split(url === '/' ? '<h2>Latest Writing</h2>' : '<h2>Recent Writing</h2>')[1].split(/<h2/)[0];
   const actual = links(recent, url).map(u => u.href).filter(u => index.some(i => i.url === u));
   assert.deepEqual(actual, index.slice(0, count).map(i => i.url));
 }
@@ -74,11 +74,26 @@ for (const subject of editorial.subjects) {
   const url = `/subjects/${subject.id}/`;
   const html = page(url);
   const actual = links(html, url).map(u => u.href).filter(u => index.some(i => i.url === u));
-  const expected = index.filter(i => editorial.subjectsFor(i.topics).some(s => s.id === subject.id));
+  const expected = index.filter(i => editorial.subjectsFor(i.topics, i.slug).some(s => s.id === subject.id));
   assert.deepEqual(actual, expected.map(i => i.url));
   links(html, url).forEach(resolves);
 }
 for (const url of ['/', '/content/', '/reading-paths/', '/books-resources/']) links(page(url), url).forEach(resolves);
+for (const item of index) {
+  if (item.slug === "test-for-2025") continue;
+  assert.ok(item.subjects.length, item.slug + ": missing subject");
+  assert.ok(editorial.formats.some(f => f.name === item.content_type), item.slug + ": missing format");
+}
+for (const format of editorial.formats) {
+  const url = "/" + format.id + "/";
+  const pageLinks = links(page(url), url);
+  const actual = pageLinks.map(u => u.href).filter(h => index.some(i => i.url === h));
+  assert.deepEqual(actual, index.filter(i => i.content_type === format.name).map(i => i.url));
+  assert.ok(sitemap.includes(origin + url));
+  pageLinks.forEach(resolves);
+}
+for (const url of ["/projects/", "/about/"]) links(page(url), url).forEach(resolves);
+assert.ok(!page("/subjects/building-with-ai/").includes("&amp;amp;"));
 const env = nunjucks.configure('_includes', { autoescape: true });
 const inactive = env.render('follow.njk', { subscription: { url: '' } });
 assert.ok(!inactive.includes('by email'));

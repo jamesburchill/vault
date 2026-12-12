@@ -605,3 +605,17 @@ button:focus-visible {
 .content { overflow-wrap: anywhere; }
 .vault-article table { display: block; max-width: 100%; overflow-x: auto; }
 @media screen and (max-width: 44.984375em) { .site-header { position: static; } }
+
+.browse-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem 1.25rem;
+  padding: 1rem 0;
+  margin: 1rem 0 1.75rem;
+  border-block: 1px solid var(--vault-line);
+}
+.browse-links [aria-current] { font-weight: bold; text-decoration: none; }
+.work-links { border-left: 3px solid var(--vault-accent); padding-left: 1.2rem; }
+.writing-list time, .content small { color: var(--vault-muted); font-size: .88rem; }
+.writing-list p { margin-top: .25rem; }
+.content section[id] { scroll-margin-top: 9rem; }

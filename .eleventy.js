@@ -23,9 +23,16 @@ module.exports = function (eleventyConfig) {
   if (subscriptionUrl && new URL(subscriptionUrl).protocol !== "https:") throw new Error("VAULT_SUBSCRIBE_URL must use HTTPS");
   eleventyConfig.addGlobalData("subscription", { url: subscriptionUrl });
   eleventyConfig.addFilter("subjectsFor", editorial.subjectsFor);
-  eleventyConfig.addFilter("inSubject", (items, subject) => items.filter(i => editorial.subjectsFor(i.data.topics).some(s => s.id === subject.id)));
+  eleventyConfig.addFilter("inSubject", (items, subject) => items.filter(i => editorial.subjectsFor(i.data.topics, i.data.slug).some(s => s.id === subject.id)));
   eleventyConfig.addFilter("nextReads", editorial.nextReads);
-  eleventyConfig.addFilter("contentType", data => data.content_type || editorial.types[data.slug] || "");
+  eleventyConfig.addGlobalData("formats", editorial.formats);
+  eleventyConfig.addGlobalData("workProjects", editorial.projects);
+  eleventyConfig.addFilter("formatFor", editorial.formatFor);
+  eleventyConfig.addFilter("projectsFor", editorial.projectsFor);
+  eleventyConfig.addFilter("inFormat", (items, id) => items.filter(i => editorial.formatFor(i.data)?.id === id));
+  eleventyConfig.addFilter("inProject", (items, id) => items.filter(i => editorial.projectsFor(i.data).some(p => p.id === id)));
+  eleventyConfig.addFilter("projectNames", data => editorial.projectsFor(data).map(p => p.name));
+  eleventyConfig.addFilter("subjectNames", data => editorial.subjectsFor(data.topics, data.slug).map(s => s.title));
   eleventyConfig.addFilter("withArticleMeta", (html, meta) => html.replace(/<\/h1>/i, match => match + meta));
   eleventyConfig.addFilter("topicQuery", value => encodeURIComponent(value));
   eleventyConfig.addWatchTarget("assets/stylesheets/extra.css");
@@ -37,7 +44,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("layout", "layout.njk");
   eleventyConfig.addGlobalData("site", {
     name: "The Vault - James Burchill",
-    description: "Essays, field notes and practical guides by James Burchill on business, technology and judgement. Explore the writing, resources and reading paths.",
+    description: "Field notes by James Burchill on building intelligent business systems, testing ideas and deciding when a person needs to step in.",
     url: "https://vault.jamesburchill.com",
     repository: "https://github.com/jamesburchill/vault",
     copyrightYear: new Date().getFullYear(),

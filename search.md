@@ -6,13 +6,13 @@ permalink: /search/
 
 # Search
 
-Find articles by title, summary, topic, or publication date. Not sure where to begin? Choose a [reading path](/reading-paths/).
+Find articles by title, project, format, subject, topic or publication date. Not sure where to begin? Choose a [reading path](/reading-paths/).
 
 <div class="search-panel" data-vault-search>
   <form class="search-form" role="search" data-search-form>
     <label for="vault-search-query">Search terms</label>
     <div class="search-control">
-      <input id="vault-search-query" type="search" name="q" autocomplete="off" placeholder="Try provenance, markdown, agents..." data-search-input>
+      <input id="vault-search-query" type="search" name="q" autocomplete="off" placeholder="Try field note, Bookkeeper Bound, agents…" data-search-input>
       <button type="submit">Search</button>
     </div>
   </form>

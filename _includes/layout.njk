@@ -96,7 +96,8 @@
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/reading-paths/">Start Here</a>
-        <a href="https://becausedrifthappens.com/">Because Drift Happens</a>
+        <a href="/field-notes/">Field Notes</a>
+        <a href="/projects/">Projects</a>
         <a href="/content/">Writing</a>
         <a href="/search/">Search</a>
         <a href="/about/">About the Vault</a>
@@ -115,6 +116,13 @@
           <h2>Read Next</h2>
           <ul>{% for next in nextReads %}<li><a href="{{ next.item.url }}">{{ next.item.data.title }}</a>{% if next.reason or next.item.data.summary %}<p>{{ next.reason or next.item.data.summary }}</p>{% endif %}</li>{% endfor %}</ul>
         </section>
+        {% endif %}
+        {% set relatedWork = {slug: slug, projects: projects} | projectsFor %}
+        {% if relatedWork.length %}
+        <aside class="work-links" aria-label="Related work">
+          <h2>Related Work</h2>
+          {% for project in relatedWork %}<p><a href="{{ project.url }}">{{ project.name }}</a> · {{ project.text }}</p>{% endfor %}
+        </aside>
         {% endif %}
         {% include "follow.njk" %}
         {% else %}{{ content | safe }}{% endif %}

@@ -2,7 +2,7 @@
 
 This repository is the source for the public vault at `https://vault.jamesburchill.com`.
 
-The Vault presents essays, field notes and practical guides by James Burchill, founder of Driftinel, systems architect, CTO and bestselling author. Its public identity aligns with jamesburchill.com; governing intelligent systems remains a topic within the broader library.
+The Vault is James Burchill’s public working notebook on building intelligent business systems. It connects observations, experiments and essays to the work behind them and preserves the broader writing archive.
 
 The public homepage is [index.md](index.md). This README is for operating the repository.
 
@@ -249,22 +249,29 @@ When the custom domain is ready, set `vault.jamesburchill.com` in GitHub Pages a
 ## Editorial Navigation and Following
 
 `/content/` is the Writing landing page; its chronological archive and existing
-article URLs are unchanged. `subjects.njk` generates four subject pages from
-explicit topic mappings in `scripts/editorial.cjs`. Unmapped writing remains in
-the archive, search and feeds. `reading-paths.md` remains manually curated; its
-existing anchors are retained, including `writing-and-judgment`.
+article URLs are unchanged. `subjects.njk` generates six subject pages from
+topic mappings and a small set of historical slug exceptions in `scripts/editorial.cjs`.
+The four original subject routes and reading-path anchors remain stable. When adding
+a topic, check the subject list and update the curated paths when appropriate.
 
-The shared article layout shows author, original publication date and explicit
-`updated`/`modified` dates only. Optional `content_type` supports descriptive
-labels; a few reviewed examples live in `scripts/editorial.cjs`. Article bodies
-are unchanged. `related_reading` can contain `{slug, reason}` entries, or `false`
+`formats.njk` generates a page per format, including `/field-notes/`. New articles
+can specify `content_type` (Field Note, Essay, Experiment, Practical Guide or Case Study)
+and an optional `projects` list of IDs from `scripts/editorial.cjs`, for example
+`projects: [rememberthis]`. These appear in search, the project directory and
+article links. Historical overrides live in the same module. The default format
+is Essay. The noindex test placeholder stays out of subject and format listings.
+Keep unpublished drafts outside the public repository. For local draft previews
+that must never emit a page, use `status: draft` and `permalink: false`.
+
+The article layout shows author, format, publication date and any explicit
+revision date. Article bodies are unchanged. `related_reading` can contain `{slug, reason}` entries, or `false`
 to suppress recommendations. Editorial selections take precedence over a fallback
 requiring two shared specific topics. Existing series/reading navigation suppresses
 additional recommendations. Source and provenance follow the reading actions.
 
 `_includes/follow.njk` keeps RSS visible. Email is disabled by default. To activate,
 provide an approved provider-hosted HTTPS signup URL as `VAULT_SUBSCRIBE_URL` in
-the build environment (including GitHub Actions). The destination must supply the
+the build environment or the matching GitHub Actions repository variable. The destination must supply the
 approved list, consent wording, privacy notice and unsubscribe process. No API key
 or local collection form is needed. The former `/newsletter` author-site URL
 returned 404 during the November 3, 2026 review; no working provider was found.

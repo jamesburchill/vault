@@ -6,7 +6,11 @@ permalink: /content/
 
 # Writing
 
-Explore essays and field notes by interest or publication date.
+Follow a [project](/projects/), explore a subject or jump to the [chronological archive](#archive).
+
+## Browse by Format
+
+<nav class="browse-links" aria-label="Formats">{% for format in formats %}<a href="/{{ format.id }}/">{{ format.title }}</a>{% endfor %}</nav>
 
 ## Browse by Subject
 

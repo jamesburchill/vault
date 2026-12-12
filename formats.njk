@@ -1,0 +1,22 @@
+---
+pagination:
+  data: formats
+  size: 1
+  alias: format
+permalink: "/{{ format.id }}/"
+eleventyComputed:
+  title: "{{ format.title }}"
+  description: "{{ format.intro }}"
+---
+<h1>{{ format.title }}</h1>
+<p>{{ format.intro }}</p>
+<nav class="browse-links" aria-label="Writing formats">{% for other in formats %}<a href="/{{ other.id }}/"{% if other.id == format.id %} aria-current="page"{% endif %}>{{ other.title }}</a>{% endfor %}</nav>
+{% set entries = collections.vaultContent | inFormat(format.id) %}
+<ul class="writing-list">
+{% for item in entries %}
+<li><time datetime="{{ item.data.date | dateOnly }}">{{ item.data.date | readableDate }}</time><br>
+<a href="{{ item.url }}">{{ item.data.title }}</a><p>{{ item.data.summary | truncate(190) }}</p></li>
+{% endfor %}
+</ul>
+<p><a href="/content/">Browse all writing by subject and date</a></p>
+{% include "follow.njk" %}

@@ -1,49 +1,65 @@
 ---
 title: Reading Paths
-description: Selected Vault articles on building with AI, architecture, business, publishing, and judgement.
+description: Six routes into James Burchill’s writing, starting with a business decision, a technical problem or a question about judgement.
 permalink: /reading-paths/
 ---
 
-# Reading Paths
+# Start with a Question
 
-Start with the problem or idea that interests you. These are selected routes through the Vault, not a required reading order.
+If you’d like to see what I’ve been working on, start with [Field Notes](/field-notes/). If you’ve got a particular problem in mind, try one of these routes.
 
-- [Building with AI](#building-with-ai)
-- [Architecture and Operations](#architecture-and-operations)
-- [Business and Product](#business-and-product)
-- [Writing and Judgement](#writing-and-judgment)
+<nav class="browse-links" aria-label="Reading paths">{% for subject in subjects %}<a href="#{{ subject.pathAnchor or subject.id }}">{{ subject.title }}</a>{% endfor %}</nav>
 
-<h2 id="building-with-ai">Building with AI</h2>
+<h2 id="programmable-business">The Programmable Business</h2>
 
-For people turning ideas into working software and deciding how much authority to give their tools.
+**What would have to be true for me to take Tuesday off?**
 
-1. [AI Can Generate Software. Reality Still Gets A Vote.](/content/2026/05/ai-can-generate-software-reality-still-gets-a-vote/) — Start with the gap between a working demonstration and a system ready for use.
-2. [Runtime Isolation Is Not Governance](/content/2026/05/runtime-isolation-is-not-governance/) — Separate the ability to execute an action from permission to take it.
-3. [Local-First AI: Put the Control Plane Back Inside the Business](/content/2026/06/local-first-ai-control-plane/) — Explore model-assisted routing with independently enforced permissions and budgets.
+1. [Business as Code](/content/2026/12/business-as-code/) puts an owner’s decisions into three small files.
+2. [The Economics of a Synthetic Enterprise](/content/2026/12/the-economics-of-a-synthetic-enterprise/) asks who actually gets those saved hours back.
+3. [Building My First Programmable Business](/content/2026/12/building-my-first-programmable-business/) shows what a simulated reminder check proved and what remains open.
 
-<h2 id="architecture-and-operations">Architecture and Operations</h2>
+[Read all ten essays in sequence](https://theprogrammablebusiness.com/#essays)
 
-For technical leaders and builders concerned with maintenance, recovery, and the consequences of design decisions.
+<h2 id="drift-and-governance">Drift &amp; Governance</h2>
 
-1. [Why Deployment Should Be Boring](/content/2026/07/why-deployment-should-be-boring/) — Begin the seven-part Inside the Architecture series.
-2. [Why Predictable Recovery Matters More Than Perfect Uptime](/content/2026/07/why-predictable-recovery-matters-more-than-perfect-uptime/) — Think about what happens after a failure.
-3. [Why We Don’t Build Custom Operating Systems](/content/2026/07/why-we-dont-build-custom-operating-systems/) — Decide which engineering obligations are worth taking on.
-4. [Apple Containers vs Docker on macOS: Differences and Trade-offs](/content/2025/09/apples-new-containerization-feature-what-it-is-how-it-differs-from-docker-and-when-to-choose-it/) — Compare local development runtimes, networking, and isolation before changing your workflow.
+**How would I know if the business stopped doing what we agreed?**
 
-<h2 id="business-and-product">Business and Product</h2>
+1. [By Inches](/content/2026/05/by-inches/) follows a series of perfectly reasonable exceptions.
+2. [Drift as a Trigger for Action](/content/2026/12/drift-as-a-trigger-for-action/) starts with a missing receipt confirmation.
+3. [Can a Business Learn From Its Own Experience?](/content/2026/12/can-a-business-learn-from-its-own-experience/) asks whether a drop in support requests means customers got what they needed.
 
-For founders and operators connecting product decisions to useful outcomes for customers.
+[Explore the technical reading guide](/governing-intelligent-systems/)
 
-1. [Build for Recurring Usefulness and Earned Trust](/content/2025/05/painkillers-arent-enough-why-your-software-product-needs-to-solve-a-repeated-addictive-problem/) — Look for recurring value without making dependence the goal.
-2. [Semantic Objects Come Before Semantic Indexes](/content/2026/06/semantic-objects-come-before-semantic-indexes/) — Understand what a business information system needs to preserve before choosing retrieval technology.
-3. [By Inches](/content/2026/05/by-inches/) — Notice how reasonable exceptions can accumulate into an expensive change of direction.
+<h2 id="building-with-ai">AI &amp; Automation</h2>
 
-<h2 id="writing-and-judgment">Writing and Judgement</h2>
+**Which part of this job should I let an agent do?**
 
-For readers interested in how ideas are communicated, challenged, and revised.
+1. [Where Agentic AI Fits in a Business Process](/content/2026/11/where-agentic-ai-fits-in-a-business-process/) takes apart a delayed order.
+2. [Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/) tests the limits of a $20 credit.
+3. [Runtime Isolation Is Not Governance](/content/2026/05/runtime-isolation-is-not-governance/) explains why a technical boundary still leaves a business decision.
 
-1. [By Inches](/content/2026/05/by-inches/) — A personal account of recognizing drift before having a name for it.
-2. [Writing for Search and AI Systems Without Chasing a New Acronym](/content/2025/05/the-evolution-of-search-from-keywords-to-context-and-the-rise-of-aiso/) — Publish useful evidence without promising visibility you cannot control.
-3. [Governing Intelligent Systems](/governing-intelligent-systems/) — Explore the systems theme connecting these notes and its working vocabulary.
+<h2 id="architecture-and-operations">Systems &amp; Architecture</h2>
 
-For a specific question, [search the Vault](/search/). To explore by publication date, [browse the archive](/content/).
+**If a server failed tomorrow, how would we get back to work?**
+
+1. [Why Deployment Should Be Boring](/content/2026/07/why-deployment-should-be-boring/) opens the seven-part Inside the Architecture series.
+2. [Why Predictable Recovery Matters More Than Perfect Uptime](/content/2026/07/why-predictable-recovery-matters-more-than-perfect-uptime/) looks at the first hour after a failure.
+3. [Why We Don’t Build Custom Operating Systems](/content/2026/07/why-we-dont-build-custom-operating-systems/) considers which obligations are worth taking on.
+
+<h2 id="business-and-product">Business &amp; Entrepreneurship</h2>
+
+**Would I still want to own this business in a year?**
+
+1. [Build for Recurring Usefulness and Earned Trust](/content/2025/05/painkillers-arent-enough-why-your-software-product-needs-to-solve-a-repeated-addictive-problem/) asks why a customer comes back.
+2. [The One-Person Holding Company](/content/2026/12/the-one-person-holding-company/) asks what happens when three businesses need the same hour.
+3. [What If a Business Could Create Another Business?](/content/2026/12/what-if-a-business-could-create-another-business/) considers how to judge a new opportunity.
+
+<h2 id="writing-and-judgment">Writing, Life &amp; Judgement</h2>
+
+**What would make me change my mind?**
+
+1. [By Inches](/content/2026/05/by-inches/) looks back at the things I stopped questioning.
+2. [Testing 90-Minute Focus Blocks Against Pomodoro](/content/2024/10/why-the-90-minute-focus-cycle-beats-the-pomodoro-technique-for-deep-work/) gives a popular productivity rule a fair test.
+3. [Writing for Search and AI Systems](/content/2025/05/the-evolution-of-search-from-keywords-to-context-and-the-rise-of-aiso/) looks at what a writer can actually promise.
+
+[Search the Vault](/search/) or [browse the complete archive](/content/).

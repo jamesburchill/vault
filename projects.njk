@@ -1,0 +1,18 @@
+---
+title: From the Workbench
+description: Connect James Burchill’s writing to the products, experiments and frameworks behind it.
+permalink: /projects/
+---
+<h1>From the Workbench</h1>
+<p>Sometimes I start with a question and end up writing software. Sometimes the software gives me a better question. Here’s where the two meet.</p>
+<nav class="browse-links" aria-label="Jump to a project">{% for p in workProjects %}<a href="#{{ p.id }}">{{ p.name }}</a>{% endfor %}</nav>
+{% for p in workProjects %}
+<section id="{{ p.id }}">
+<h2>{{ p.name }}</h2>
+<p>{{ p.text }}</p>
+{% set notes = collections.vaultContent | inProject(p.id) %}
+{% if notes.length %}<ul>{% for item in notes %}<li><a href="{{ item.url }}">{{ item.data.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% if p.id == "programmable-business" %}<p><a href="/subjects/programmable-business/">Browse the complete Vault collection</a></p>{% endif %}
+<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>
+</section>
+{% endfor %}

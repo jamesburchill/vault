@@ -38,6 +38,7 @@ jobs:
 
       - name: Build
         env:
+          VAULT_SUBSCRIBE_URL: ${{ vars.VAULT_SUBSCRIBE_URL }}
           PROVENANCE_SIGNING_PRIVATE_KEY_JWK: ${{ secrets.PROVENANCE_SIGNING_PRIVATE_KEY_JWK }}
         run: npm run build
 

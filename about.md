@@ -8,21 +8,19 @@ permalink: /about/
 
 # About the Vault
 
-I’m James Burchill, founder of [Driftinel](https://driftinel.com/), systems architect, CTO and bestselling author. Over four decades, I have founded companies, led engineering teams, built software, written, taught, and worked with organizations navigating change.
+I’m [James Burchill](https://jamesburchill.com/). I’ve spent four decades building companies, writing software, teaching and asking people why they do things a particular way. Occasionally I remember to ask myself.
 
-Software engineering, publishing, marketing, teaching, and entrepreneurship all inform how I approach a problem. The Vault is my collection of writing, bringing those perspectives together in practical knowledge, essays, field notes, and resources.
+The Vault is my working notebook. A [field note](/field-notes/) starts with something I noticed. An [experiment](/experiments/) gives me a way to check it. Sometimes the result is a [practical guide](/practical-guides/). Sometimes it’s a better question.
 
-## What You’ll Find Here
+## What I’m Working On
 
-I write about building with AI, making architecture decisions, designing useful products, preserving context, and communicating ideas clearly. Some pieces explain a specific engineering choice. Others start with a business problem or a pattern I have noticed over time.
+[The Programmable Business](https://theprogrammablebusiness.com/) asks how much of a business could run on decisions the owner has already made. [Because Drift Happens](https://becausedrifthappens.com/) asks how we’d notice if it started doing something else.
 
-[Because Drift Happens™](https://becausedrifthappens.com/) connects much of this work. Plans, software, processes, and assumptions change. I’m interested in how we notice that movement and keep systems useful, understandable, and accountable.
-
-These are field notes, not a claim that every question is settled. I distinguish proposals from established practice and revisit arguments as the evidence and my understanding develop. Original publication dates remain intact; substantive revisions carry a review note.
+You’ll also find [essays](/essays/) on writing, judgement and life outside work. I keep original dates and mark substantive revisions so you can see when my thinking changes.
 
 ## The Work Behind the Writing
 
-I’m the founder of [Driftinel](https://driftinel.com/), a managed service operating in an invite-only pilot to help business owners keep their promises and catch problems early. It is not generally available. I also serve as CTO at [Tooljar](https://tooljar.com/) and Principal & Systems Architect at JMG.
+I’m Principal & Systems Architect at [James Media Group](https://jamesmediagroup.ca/services/) and CTO at [Tooljar](https://tooljar.com/). [From the Workbench](/projects/) connects my writing with individual projects, from email reminders to remote monitoring.
 
 I’ve also written three bestselling books and taught at Sheridan College and McMaster University. Writing, teaching, and building systems continue to inform the ideas I explore here.
 

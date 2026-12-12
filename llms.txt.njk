@@ -5,9 +5,7 @@ eleventyExcludeFromCollections: true
 ---
 # The Vault - James Burchill
 
-The Vault is the collection of writing by James Burchill, founder of Driftinel, systems architect, CTO and bestselling author.
-
-The library shares practical knowledge, essays, field notes, and resources across business, technology, AI, systems architecture, publishing, and teaching. Because Drift Happens is the drift and governance framework that informs James’s systems work. Driftinel is an independent managed service operating in an invite-only pilot to help business owners keep their promises and catch problems early. It is not generally available. James also serves as CTO at Tooljar and Principal & Systems Architect at JMG. Governing intelligent systems remains a deeper technical theme within this broader collection.
+James Burchill writes field notes, essays, experiments, case studies and practical guides about building intelligent business systems. The Programmable Business explores which decisions software can carry out. Because Drift Happens examines the gap between intended and observed behaviour.
 
 Canonical site: {{ site.url }}/
 
@@ -16,6 +14,11 @@ Repository: {{ site.repository }}
 Primary source areas:
 
 - / - vault home
+- /reading-paths/ - curated introductions
+- /projects/ - projects and related writing
+{% for format in formats %}- /{{ format.id }}/ - {{ format.title }}
+{% endfor %}{% for subject in subjects %}- /subjects/{{ subject.id }}/ - {{ subject.title | safe }}
+{% endfor %}
 - /governing-intelligent-systems/ - category guide and starting point
 - /because-drift-happens/ - core thesis
 - /about/ - James Burchill’s background and the purpose of The Vault

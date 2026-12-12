@@ -24,6 +24,10 @@ eleventyExcludeFromCollections: true
     <loc>{{ site.url }}/because-drift-happens/</loc>
   </url>
   <url><loc>{{ site.url }}/books-resources/</loc></url>
+  <url><loc>{{ site.url }}/projects/</loc></url>
+{%- for format in formats %}
+  <url><loc>{{ site.url }}/{{ format.id }}/</loc></url>
+{%- endfor %}
 {%- for subject in subjects %}
   <url><loc>{{ site.url }}/subjects/{{ subject.id }}/</loc></url>
 {%- endfor %}

@@ -75,6 +75,10 @@
       item.summary,
       item.slug,
       item.date_published,
+      item.content_type,
+      item.content_type === "Field Note" ? "field notes" : "",
+      ...(item.projects || []),
+      ...(item.subjects || []),
       ...(item.topics || [])
     ].join(" "));
   };
