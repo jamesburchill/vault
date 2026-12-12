@@ -269,12 +269,17 @@ to suppress recommendations. Editorial selections take precedence over a fallbac
 requiring two shared specific topics. Existing series/reading navigation suppresses
 additional recommendations. Source and provenance follow the reading actions.
 
-`_includes/follow.njk` keeps RSS visible. Email is disabled by default. To activate,
-provide an approved provider-hosted HTTPS signup URL as `VAULT_SUBSCRIBE_URL` in
-the build environment or the matching GitHub Actions repository variable. The destination must supply the
-approved list, consent wording, privacy notice and unsubscribe process. No API key
-or local collection form is needed. The former `/newsletter` author-site URL
-returned 404 during the November 3, 2026 review; no working provider was found.
+`_includes/follow.njk` keeps RSS visible. The GitHub Actions repository variable
+`VAULT_SUBSCRIBE_URL` points to https://subscribe.jamesburchill.com/ for double opt-in.
+An empty variable hides the link on the next build. The independent Vault Mail
+service owns consent, delivery and approval. Keep credentials and lists out of this repo.
+
+On a NEW article, set `notify_subscribers: true` before first publication to
+request review. Optional `email_intro: "A short introduction."` replaces the
+summary in the email. Both fields are public in the search index. Omission
+means no notification. Previously recorded URLs and imports more than seven
+days old are ignored. A 15-minute scan queues eligible pages for approval at
+https://subscribe.jamesburchill.com/admin. Publishing alone never sends an issue.
 
 `/books-resources/` links to the verified featured book, learning guides and public
 MCP connection instructions. No earlier book catalogue has been invented.

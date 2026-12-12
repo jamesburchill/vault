@@ -142,6 +142,13 @@ module.exports = function (eleventyConfig) {
         errors.push(`${path}: "slug" must be a non-empty string`);
       }
 
+      if (fields.has("notify_subscribers") && typeof data.notify_subscribers !== "boolean") {
+        errors.push(`${path}: notify_subscribers must be true or false`);
+      }
+      if (fields.has("email_intro") && typeof data.email_intro !== "string") {
+        errors.push(`${path}: email_intro must be a string`);
+      }
+
       if (fields.has("summary") && typeof data.summary !== "string") {
         errors.push(`${path}: "summary" must be a string`);
       }
