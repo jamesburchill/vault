@@ -12,12 +12,14 @@ permalink: /
 
 # Field Notes from Building Intelligent Business Systems
 
-I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepreneur and author. I build software and run businesses. This is where I write about the decisions I had to make, what surprised me and what I’d do differently next time.
+<div class="button-row">
+  {% if subscription.url %}<a class="md-button md-button--primary" href="{{ subscription.url }}">Sign up for Vault updates by email</a>
+  <a class="md-button" href="/field-notes/">Read the field notes</a>
+  {% else %}<a class="md-button md-button--primary" href="/field-notes/">Read the field notes</a>
+  <a class="md-button" href="/reading-paths/">Start with a question</a>{% endif %}
+</div>
 
-<p class="button-row">
-  <a class="md-button md-button--primary" href="/field-notes/">Read the field notes</a>
-  <a class="md-button" href="/reading-paths/">Start with a question</a>
-</p>
+I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepreneur and author. I build software and run businesses. This is where I write about the decisions I had to make, what surprised me and what I’d do differently next time.
 
 ## What I’m Exploring Now
 

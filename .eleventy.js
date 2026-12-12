@@ -192,10 +192,22 @@ module.exports = function (eleventyConfig) {
     }).format(date);
   }
 
+  // Front matter holds calendar dates (UTC midnight), not Toronto instants.
+  const torontoToday = new Intl.DateTimeFormat("sv-SE", {
+    timeZone: "America/Toronto", year: "numeric", month: "2-digit", day: "2-digit"
+  }).format(new Date());
+
   function isPublished(item) {
     const status = String(item.data.status || "published").toLowerCase();
-    return status !== "draft" && status !== "private";
+    return status === "published" && contentDate(item).toISOString().slice(0, 10) <= torontoToday;
   }
+
+  // Filtering the lists alone would still publish the direct article URL.
+  eleventyConfig.addPreprocessor("publication-date", "md", function (data) {
+    if (isVaultArticlePath(this.inputPath) && !isPublished({data, inputPath: this.inputPath})) {
+      return false;
+    }
+  });
 
   function oldWordPressPath(originalUrl) {
     if (!originalUrl) {

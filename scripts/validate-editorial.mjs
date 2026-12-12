@@ -48,7 +48,7 @@ for (const item of index) {
   assert.equal(meta.includes('Revised'), !!body.date_modified);
   if (body.date_modified) assert.ok(meta.includes(`datetime="${body.date_modified}"`));
   assert.ok(html.includes('View source Markdown') && html.includes('Verified Provenance'));
-  assert.equal(html.includes('Get new essays and field notes by email.'), Boolean(process.env.VAULT_SUBSCRIBE_URL));
+  assert.equal(html.includes('Sign up for Vault updates by email'), Boolean(process.env.VAULT_SUBSCRIBE_URL));
   assert.ok(html.includes('Follow new writing by RSS'));
   assert.ok(rss.includes(item.url));
   const excludedFromSitemap = /^sitemap: false$/m.test(fs.readFileSync(item.source_path, 'utf8'));

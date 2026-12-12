@@ -274,12 +274,20 @@ additional recommendations. Source and provenance follow the reading actions.
 An empty variable hides the link on the next build. The independent Vault Mail
 service owns consent, delivery and approval. Keep credentials and lists out of this repo.
 
-On a NEW article, set `notify_subscribers: true` before first publication to
-request review. Optional `email_intro: "A short introduction."` replaces the
-summary in the email. Both fields are public in the search index. Omission
-means no notification. Previously recorded URLs and imports more than seven
-days old are ignored. A 15-minute scan queues eligible pages for approval at
-https://subscribe.jamesburchill.com/admin. Publishing alone never sends an issue.
+To schedule a series, set each article to `status: published` and give it its own
+`date: YYYY-MM-DD` in Toronto. Pages rebuild daily at 00:07 Toronto and on push.
+Dates later than today stay out of rendered article pages, archives and feeds.
+The public GitHub repository and static assets remain public. Avoid hand-written
+links to unreleased pages. GitHub may delay scheduled builds.
+
+All new writing enters email review by default, across every format. Set
+`notify_subscribers: false` before first publication to opt out. Imported URLs
+with `original_url`, pages excluded from the sitemap and pieces dated more
+than seven days ago stay out. The search index exposes eligibility and the
+optional public `email_intro` that replaces the summary in a digest. Previously
+recorded URLs never queue again. Review new pieces at
+https://subscribe.jamesburchill.com/admin after the next 15-minute scan.
+Skip individual pieces or a whole issue. Approval is required to send.
 
 `/books-resources/` links to the verified featured book, learning guides and public
 MCP connection instructions. No earlier book catalogue has been invented.

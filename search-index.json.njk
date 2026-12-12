@@ -22,7 +22,7 @@ eleventyExcludeFromCollections: true
       "raw_markdown_url": {{ item.inputPath | rawSourceUrl(site.repository) | json | safe }},
       "date_published": {{ item.data.date | dateOnly | json | safe }},
       "type": "article",
-      "notify_subscribers": {% if item.data.notify_subscribers === true %}true{% else %}false{% endif %},
+      "notify_subscribers": {% if item.data.notify_subscribers !== false and not item.data.original_url and item.data.sitemap !== false %}true{% else %}false{% endif %},
       "email_intro": {{ (item.data.email_intro or "") | json | safe }},
       "content_type": {{ ((item.data | formatFor).name or "") | json | safe }},
       "projects": {{ (item.data | projectNames) | json | safe }},

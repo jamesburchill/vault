@@ -284,6 +284,8 @@ button:focus-visible {
 }
 
 .md-button {
+  text-align: center;
+  text-wrap: balance;
   border: 2px solid var(--vault-header);
   border-radius: 6px;
   color: var(--vault-header);
@@ -305,7 +307,7 @@ button:focus-visible {
   display: flex;
   flex-wrap: wrap;
   gap: 0.55rem;
-  margin-top: 1.2rem;
+  margin: 1.2rem 0;
 }
 
 .search-panel {
@@ -543,15 +545,24 @@ button:focus-visible {
   color: #d9dfd3;
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  font-size: 13px;
+  line-height: 1.5;
+  gap: 0.45rem 0.9rem;
   justify-content: center;
-  padding: 1.2rem clamp(1rem, 4vw, 5rem);
+  padding: 1rem clamp(1rem, 4vw, 5rem);
 }
 
 .site-footer a {
   color: #eee6d5;
-  font-size: 0.86rem;
-  text-decoration: none;
+  font: inherit;
+  text-decoration: underline;
+  text-decoration-color: #a9b3a8;
+  white-space: nowrap;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  text-decoration-color: currentColor;
 }
 
 @media screen and (max-width: 44.984375em) {

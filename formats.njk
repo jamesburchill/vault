@@ -10,6 +10,9 @@ eleventyComputed:
 ---
 <h1>{{ format.title }}</h1>
 <p>{{ format.intro }}</p>
+{% if subscription.url %}
+<p><a class="md-button md-button--primary" href="{{ subscription.url }}">Sign up for Vault updates by email</a></p>
+{% endif %}
 <nav class="browse-links" aria-label="Writing formats">{% for other in formats %}<a href="/{{ other.id }}/"{% if other.id == format.id %} aria-current="page"{% endif %}>{{ other.title }}</a>{% endfor %}</nav>
 {% set entries = collections.vaultContent | inFormat(format.id) %}
 <ul class="writing-list">
