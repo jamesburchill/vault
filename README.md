@@ -272,7 +272,7 @@ additional recommendations. Source and provenance follow the reading actions.
 `_includes/follow.njk` keeps RSS visible. The GitHub Actions repository variable
 `VAULT_SUBSCRIBE_URL` points to https://subscribe.jamesburchill.com/ for double opt-in.
 An empty variable hides the link on the next build. The independent Vault Mail
-service owns consent, delivery and approval. Keep credentials and lists out of this repo.
+service owns consent, scheduling and delivery. Keep credentials and lists out of this repo.
 
 To schedule a series, set each article to `status: published` and give it its own
 `date: YYYY-MM-DD` in Toronto. Pages rebuild daily at 00:07 Toronto and on push.
@@ -280,14 +280,17 @@ Dates later than today stay out of rendered article pages, archives and feeds.
 The public GitHub repository and static assets remain public. Avoid hand-written
 links to unreleased pages. GitHub may delay scheduled builds.
 
-All new writing enters email review by default, across every format. Set
+New writing in every format enters the email schedule automatically. Set
 `notify_subscribers: false` before first publication to opt out. Imported URLs
 with `original_url`, pages excluded from the sitemap and pieces dated more
 than seven days ago stay out. The search index exposes eligibility and the
 optional public `email_intro` that replaces the summary in a digest. Previously
 recorded URLs never queue again. Review new pieces at
 https://subscribe.jamesburchill.com/admin after the next 15-minute scan.
-Skip individual pieces or a whole issue. Approval is required to send.
+The default send time is 10 a.m. Toronto, with a final scan before delivery.
+Later discoveries go into the next digest. Move or exclude individual pieces,
+change delivery for the whole mailing, send now, skip a mailing or pause delivery.
+Subscribers receive at most one digest per Toronto day.
 
 `/books-resources/` links to the verified featured book, learning guides and public
 MCP connection instructions. No earlier book catalogue has been invented.
