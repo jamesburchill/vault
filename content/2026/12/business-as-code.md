@@ -141,3 +141,11 @@ Give someone the operating instructions and a month's worth of figures. Ask them
 Every time I have to say, "Oh, I should probably have mentioned that," I've found another piece of the business that's still running in my head.
 
 I suspect I've got quite a bit of code to write.
+
+---
+
+[Previous — Part 2. What If Your Organizational Structure Was a Runtime Decision?](/content/2026/12/what-if-your-organizational-structure-was-a-runtime-decision/)
+
+[Next — Part 4. Drift as a Trigger for Action](/content/2026/12/drift-as-a-trigger-for-action/)
+
+[All ten essays in The Programmable Business](https://theprogrammablebusiness.com/#essays)

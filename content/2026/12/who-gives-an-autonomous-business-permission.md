@@ -126,4 +126,8 @@ Now I'm curious about the economics of the thing.
 
 ---
 
-[Explore The Programmable Business series](https://theprogrammablebusiness.com/#essays) · [Previous essay — Drift as a Trigger for Action](/content/2026/12/drift-as-a-trigger-for-action/)
+[Previous — Part 4. Drift as a Trigger for Action](/content/2026/12/drift-as-a-trigger-for-action/)
+
+[Next — Part 6. The Economics of a Synthetic Enterprise](/content/2026/12/the-economics-of-a-synthetic-enterprise/)
+
+[All ten essays in The Programmable Business](https://theprogrammablebusiness.com/#essays)

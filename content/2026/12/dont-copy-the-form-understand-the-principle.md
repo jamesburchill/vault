@@ -16,7 +16,9 @@ canonical_url: ""
 
 # Don't Copy the Form. Understand the Principle.
 
-![Da Vinci-inspired flapping-wing flying machine contrasted with a modern fixed-wing jet](/assets/2026/12/dont-copy-the-form-understand-the-principle.webp)
+![Models of a flapping-wing flying machine and a passenger jet stand side by side on a workbench.](/assets/2026/12/dont-copy-the-form-understand-the-principle.webp)
+
+*Part 1 of the Synthetic Enterprise Architecture series*
 
 **Perhaps we're making the same mistake with AI that early inventors made with flight.**
 
@@ -60,3 +62,9 @@ Modelling existing systems is a perfectly reasonable starting point. But it can 
 **The future of AI-native organizations may look remarkably little like the organizations we know today.**
 
 After all, an aeroplane doesn't need to flap its wings.
+
+---
+
+[Next — Part 2. What If Your Organizational Structure Was a Runtime Decision?](/content/2026/12/what-if-your-organizational-structure-was-a-runtime-decision/)
+
+[All ten essays in The Programmable Business](https://theprogrammablebusiness.com/#essays)

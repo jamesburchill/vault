@@ -18,6 +18,8 @@ canonical_url: ""
 
 ![An organizational chart breaks apart into clusters of cubes orbiting a single amber sphere.](/assets/2026/12/what-if-your-organizational-structure-was-a-runtime-decision.webp)
 
+*Part 2 of the Synthetic Enterprise Architecture series*
+
 Earlier today, I [published an article](/content/2026/12/dont-copy-the-form-understand-the-principle/) questioning whether we're making the same mistake with AI that early inventors made with flight.
 
 Leonardo da Vinci studied birds and designed flying machines that flapped their wings.
@@ -146,3 +148,11 @@ A business that effectively redesigns how it works as circumstances demand.
 Now that's an interesting architectural challenge.
 
 And one I intend to explore.
+
+---
+
+[Previous — Part 1. Don't Copy the Form. Understand the Principle.](/content/2026/12/dont-copy-the-form-understand-the-principle/)
+
+[Next — Part 3. Business as Code](/content/2026/12/business-as-code/)
+
+[All ten essays in The Programmable Business](https://theprogrammablebusiness.com/#essays)
