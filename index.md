@@ -13,7 +13,7 @@ permalink: /
 # Field Notes from Building Intelligent Business Systems
 
 <div class="button-row">
-  {% if subscription.url %}<a class="md-button md-button--primary" href="{{ subscription.url }}">Sign up for Vault updates by email</a>
+  {% if subscription.url %}<a class="md-button md-button--primary" href="{{ subscription.url }}">Get Vault updates by email</a>
   <a class="md-button" href="/field-notes/">Read the field notes</a>
   {% else %}<a class="md-button md-button--primary" href="/field-notes/">Read the field notes</a>
   <a class="md-button" href="/reading-paths/">Start with a question</a>{% endif %}

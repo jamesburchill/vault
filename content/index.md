@@ -8,7 +8,7 @@ permalink: /content/
 
 Follow a [project](/projects/), explore a subject or jump to the [chronological archive](#archive).
 
-{% if subscription.url %}<p><a class="md-button md-button--primary" href="{{ subscription.url }}">Sign up for Vault updates by email</a></p>{% endif %}
+{% if subscription.url %}<p><a class="md-button md-button--primary" href="{{ subscription.url }}">Get Vault updates by email</a></p>{% endif %}
 
 ## Browse by Format
 
