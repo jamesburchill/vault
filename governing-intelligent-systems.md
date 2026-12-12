@@ -33,6 +33,8 @@ The reason is simple: [Because Drift Happens™](https://becausedrifthappens.com
 - [Because Drift Happens™](https://becausedrifthappens.com/)  
   The core thesis behind this work.
 
+- [Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/) — How to limit, review and withdraw an agent’s authority while work is underway.
+
 - [Runtime Isolation Is Not Governance](/content/2026/05/runtime-isolation-is-not-governance/)  
   AI agent runtimes solve the execution problem, but serious autonomous systems also need governance, authorization, escalation, and provenance.
 

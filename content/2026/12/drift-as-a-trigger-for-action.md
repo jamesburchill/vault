@@ -127,3 +127,5 @@ I'd be quite happy for it to do all three.
 Whether you're happy for it to send me the email is another matter entirely.
 
 **Who gave it permission to do that?**
+
+[Continue to Part 5 — Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/)

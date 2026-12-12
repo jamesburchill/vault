@@ -44,6 +44,7 @@ Without those things, the system may still run. It may even look productive. But
 
 - [Because Drift Happens™ doctrine site](https://becausedrifthappens.com/)
 - [Governing Intelligent Systems](/governing-intelligent-systems/)
+- [Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/) — What happens when a commitment changes after an agent has permission to act?
 - [Runtime Isolation Is Not Governance](/content/2026/05/runtime-isolation-is-not-governance/)
 - [Local-First AI: Put the Control Plane Back Inside the Business](/content/2026/06/local-first-ai-control-plane/)
 - [Token Accounting and the Flow of Machine Cognition](/content/2026/06/token-accounting-machine-cognition/)

@@ -37,6 +37,7 @@ For the deeper systems theme, explore [Governing Intelligent Systems](/governing
 
 - [By Inches](/content/2026/05/by-inches/) -- A personal introduction to the way small exceptions change a system’s direction.
 - [AI Can Generate Software. Reality Still Gets A Vote.](/content/2026/05/ai-can-generate-software-reality-still-gets-a-vote/) -- Why easier building makes practical review more valuable.
+- [Who Gives an Autonomous Business Permission?](/content/2026/12/who-gives-an-autonomous-business-permission/) — How a $20 credit exposes the decisions hidden in a simple instruction.
 - [Why We Don’t Build Custom Operating Systems](/content/2026/07/why-we-dont-build-custom-operating-systems/) -- An engineering choice explained through its consequences for customers.
 
 ## Recent Writing
