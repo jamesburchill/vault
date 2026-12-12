@@ -20,49 +20,33 @@ canonical_url: ""
 
 *Part 5 of the Synthetic Enterprise Architecture series*
 
-It's Friday afternoon. You're still waiting for the proposal I promised you on Monday.
-
-Your AI assistant has drafted a perfectly reasonable email asking me when you can expect it.
-
-You read it and say, “Looks good.”
+Your AI assistant drafts an email asking me when you can expect the proposal I promised you on Monday. You read it and say, “Looks good.”
 
 Did you just authorize it to send me the email?
-
-I'd suggest we settle that question before either of us goes home for the weekend.
 
 In [Drift as a Trigger for Action](/content/2026/12/drift-as-a-trigger-for-action/), I left you with that email sitting in your drafts folder. Let's give your assistant a little more latitude.
 
 “Go ahead and send James a reminder if the proposal hasn't arrived by four.”
 
-At 3:58 I call you. We have a lovely chat. You agree to give me until Tuesday.
+At 3:58 on Friday afternoon, I call you. We agree that Tuesday will be fine.
 
-At four o'clock I get your email.
+Two minutes later, I get your email asking where the proposal is.
 
-Well, that was a short extension.
+## What changed in those two minutes?
 
-## Who knew what at four o'clock?
+You and I both knew about Tuesday. Your assistant was still working with Friday's deadline. It could produce a complete record of the instructions you gave it and show you exactly how it followed them.
 
-You knew about Tuesday. I knew about Tuesday. The one party to this arrangement capable of sending several thousand emails an hour was still working on Friday.
+I think that's an important distinction for anyone designing a business around AI. You can have an accurate record of a decision that's no longer valid.
 
-Your assistant could show you the original instruction, the empty inbox and the exact time it sent the message. You'd have a lovely audit trail explaining how you managed to annoy me.
+I'd like to be able to change the due date on my phone while we're talking. That one change should take care of the reminder as well. I have very little interest in maintaining a second calendar of things I've given a machine permission to do.
 
-So what would I change?
+In the business I'm designing, the software would check the commitment again just before sending. If the date has changed, the original instruction expires.
 
-For a start, I'd like to be able to open the commitment on my phone while we're talking and move it to Tuesday. That one change should take care of the reminder as well.
-
-I have very little interest in maintaining a second calendar of things I've given a machine permission to do.
-
-In the business I'm designing, that Friday instruction belongs to a particular version of a commitment. Change the due date and the old instruction expires. Just before sending, the software has to check that the commitment is still current and the proposal is still outstanding.
-
-Tuesday rolls around. Does the assistant get to send another reminder?
-
-That depends. Did you tell it to follow up on all overdue proposals, or did you tell it to send James one email on Friday?
-
-There's quite a business hiding in the difference between those two sentences.
+Whether it can send a reminder on Tuesday depends on what you authorized. “Follow up on overdue proposals” and “Send James an email on Friday” give your assistant different responsibilities.
 
 ## How much is a $20 decision worth?
 
-Let's go back to the 47 receipts that went missing in the last article.
+Let's go back to the 47 receipts we were investigating in the last article.
 
 Suppose I give the software running Bookkeeper Bound permission to issue a $20 credit to a customer inconvenienced by a service interruption.
 
@@ -80,27 +64,23 @@ Here's a version I'd be more comfortable trying in a simulation.
 
 > For this interruption, issue one $20 credit per affected paying account once we've verified the delay. Allow up to $200 in total. If the proposed credits exceed $200, bring me the whole list before issuing any of them.
 
-Why the whole list?
+Suppose eleven customers qualify. If I let the software issue credits until it reaches $200, the customer who happens to be last on the list gets nothing.
 
-Because I'd rather decide how to treat eleven customers in the same predicament than explain to the eleventh why the first ten got their money and she didn't.
+**I've just allowed the order in which a computer processes a list to determine my customer service policy.**
 
-There's a customer service policy buried in the order in which a computer processes a list.
-
-I'd like to have a say in it.
+I'd like to make that decision myself.
 
 ## Can the business change its mind?
 
 When I started this series, I [questioned the wisdom of giving AI agents job descriptions](/content/2026/12/dont-copy-the-form-understand-the-principle/). Then I wondered whether [the business could organize itself around the work](/content/2026/12/what-if-your-organizational-structure-was-a-runtime-decision/).
 
-That raises an interesting problem. If the team that investigates the receipts comes together on Friday and disappears on Saturday, where does the authority to issue those credits live?
+If the team investigating the receipts comes together on Friday and disbands on Saturday, who decides whether the credits can still be issued?
 
-My answer is in the instructions I described in [Business as Code](/content/2026/12/business-as-code/).
+That's one reason I want the owner's instructions to stay with the business, as I described in [Business as Code](/content/2026/12/business-as-code/).
 
-I want Synthetic Enterprise Architecture (SEA) to be able to change how it does the work. It could group the receipts by account, check for previous credits and ask a second process to verify the total. If it finds a quicker way to do all that, wonderful.
+I'd give Synthetic Enterprise Architecture (SEA) the flexibility to group receipts by account, check for previous credits and verify the total. It could even point out that increasing the limit to $220 would resolve all eleven cases.
 
-If it discovers that a limit of $220 would save it the trouble of calling me, I'd be delighted to hear the suggestion.
-
-I would be considerably less delighted to discover it had approved its own suggestion.
+I'd still have to approve the increase.
 
 The part I'd like to see demonstrated is what happens when I withdraw permission halfway through the job. Show me which credits went through, which are still pending and which, if any, we're unsure about. Check the uncertain ones against the billing records before anybody tries again.
 
@@ -112,15 +92,9 @@ If it was me, show me the instruction I approved, the account it applied to and 
 
 ## What does it cost to ask me?
 
-I could save myself quite a bit of programming by insisting that every credit come to me for approval.
+I could insist on approving every credit. That's easy enough to arrange.
 
-Of course, I'd have to be available to approve every credit.
-
-Which brings me back to that Tuesday off I wanted when I started [The Programmable Business](https://theprogrammablebusiness.com/).
-
-If I spend Tuesday morning on my phone approving a succession of perfectly reasonable $20 decisions, I've built myself a rather elaborate way of going to work.
-
-Now I'm curious about the economics of the thing.
+But one of my reasons for developing [The Programmable Business](https://theprogrammablebusiness.com/) was to be able to take Tuesday off. If I spend the morning approving $20 credits on my phone, I've simply changed where I work.
 
 **How much should I be willing to spend to get my Tuesday back?**
 

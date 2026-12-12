@@ -24,40 +24,25 @@ canonical_url: ""
 
 Leonardo da Vinci studied birds and designed flying machines that mimicked the flapping of their wings.
 
-It was a logical approach. Birds could fly, so why not copy birds?
+It makes sense. If you want to fly, study something that flies. The trick is deciding which part of the exercise to copy.
 
-But the breakthrough in powered flight came from understanding the underlying principles of flight, rather than replicating the mechanics of a bird.
+I think we're at much the same point with AI.
 
-I wonder if we're making a similar mistake with agentic AI.
+I've been looking at how to organize a business using AI agents. Almost without thinking, I started assigning job titles, grouping the agents into departments and deciding who would report to whom.
 
-We're creating AI teams that mirror human organizational structures. We assign agents roles, establish departments, introduce managers and define reporting hierarchies.
+In other words, I started with an organization chart.
 
-I've been exploring this approach myself.
+Consider a purchase that requires a second signature. Why do you need one? Perhaps you want someone to check that the goods arrived before you pay the invoice. Perhaps the amount exceeds the purchaser's spending authority.
 
-But human organizational structures evolved, in part, to accommodate human limitations:
+Those are two different business decisions. You'd have a difficult time figuring that out from a box on a chart marked “Manager.”
 
-- Limited memory and attention.
-- Communication bottlenecks.
-- Cognitive capacity.
-- Specialization of knowledge.
-- Coordination across people and time.
-- The need for management and supervision.
+## What are we trying to accomplish?
 
-AI has an entirely different set of capabilities and constraints.
+People specialize. We have limited time and attention, and we need ways to coordinate our work. Many of the structures we've developed to run a business reflect those realities.
 
-So why are we imposing organizational structures designed around human limitations on a fundamentally different form of intelligence?
+AI has its own limitations. Before I start reproducing departments in software, I'd like to know what the customer expects, what information and skills the work requires, who can authorize a decision and how we'll check the result.
 
-Perhaps we should start with first principles instead:
-
-- What outcome are we trying to achieve?
-- What information is required?
-- What capabilities are needed?
-- How should decisions be made?
-- What governance and accountability are necessary?
-
-Then design around what AI does best, rather than how humans have historically organized themselves to accomplish the same things.
-
-Modelling existing systems is a perfectly reasonable starting point. But it can also become an intellectual constraint.
+I may still want that second signature. Now I know why.
 
 **The future of AI-native organizations may look remarkably little like the organizations we know today.**
 

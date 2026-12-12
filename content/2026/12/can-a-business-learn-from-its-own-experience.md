@@ -21,51 +21,37 @@ canonical_url: ""
 
 We moved the button.
 
-You'll recall [the missing invoice](/content/2026/12/the-economics-of-a-synthetic-enterprise/). People kept asking for a copy, so in our imaginary business we put a great big “Download invoice” button where we thought they'd see it.
+You'll recall [the missing invoice](/content/2026/12/the-economics-of-a-synthetic-enterprise/). People kept asking for a copy, so in our imaginary business we put the “Download invoice” button where we thought they'd see it.
 
 The following month, requests for copies dropped from fifteen to two.
 
 What did the business learn?
 
-I'd imagine the person who moved the button has a fairly strong opinion.
+Before I give the person who moved the button full credit, I'd like to know what happened to the other thirteen enquiries.
 
-I'd like to speak to the other thirteen people.
+## What did we measure?
 
-## A very successful way of losing customers
+Suppose we also moved the link to customer support that day. It's now at the bottom of a page very few people visit.
 
-Suppose the same day we moved the button, we also moved the link to customer support. It's now tucked away at the bottom of a page nobody visits.
+We've made it easier to download an invoice and harder to tell us you can't find it. Either change could account for the drop in support requests. For that matter, it may have been a quiet month.
 
-We've made it easier to get an invoice and considerably harder to tell us you can't.
+The question I want answered is whether more customers managed to get their invoices.
 
-Both changes would look wonderful on the same graph.
+I can give software an excellent memory. It can tell me who moved the button, when they moved it and what everyone at the meeting thought of the colour. That's useful history. I still need evidence that the change helped the customer.
 
-Of course, there's a third possibility. It was a quiet month. Only two people wanted a copy.
+## Why is the button there?
 
-This is where I get a little fussy about the word *learn*.
-
-I can give a piece of software a very good memory. It can tell me who moved the button, when they moved it, what colour it used to be and what everybody in the meeting had to say about the new colour.
-
-I'd trade most of that for an answer to a fairly simple question.
-
-Did more people manage to get their invoice?
-
-## Try explaining it to the next fellow
-
-Imagine a new employee starts on Monday and asks why the invoice button is up there beside the customer's name.
+Imagine a new employee asks why the invoice button is beside the customer's name.
 
 “Because James wanted it there.”
 
-That's an entirely plausible explanation. It's also a rather unfortunate way to preserve knowledge in a business I might eventually like to leave.
+That's an entirely plausible explanation. It also means the next person who wants to change the page has to come and find me.
 
-Try this one.
+Here's an answer I'd find more useful.
 
-“People looking for an old invoice kept opening their account details. We put a link there and watched a few of them use it. They found the invoice they wanted without having to ask us.”
+“Customers looking for an old invoice kept opening their account details. We added a link there and watched a few of them use it. They found the invoice they wanted without having to ask us.”
 
-Now the new fellow has something he can use. If we redesign the account page next year, he knows which bit of customer behaviour is worth checking again.
-
-He might even find a better place for the button.
-
-That's the sort of explanation I'd like a programmable business to be able to give me. I'd also like to know how much of it we observed and how much we made up afterwards because it sounded sensible.
+Now the employee knows what to check when we redesign the page. She may even find a better place for the button.
 
 ## And then along comes the bookkeeper
 
@@ -75,25 +61,17 @@ We've just given her a very convenient way to sign in twelve times.
 
 Should the business conclude that putting the button beside the customer's name was a mistake?
 
-It worked beautifully for the fellow who wanted one invoice. She's trying to do a different job.
+It worked for the customer looking for one invoice. The bookkeeper has a different job to do.
 
 A business that remembers only the winning answer is going to spend a great deal of time rediscovering the question.
 
-I'd be rather pleased if, six months from now, I suggested adding a download button to each account and the software interrupted me.
+Six months from now, if I suggest adding a download button to each account, I'd like the software to remind me of that distinction.
 
 “We tried that. It helped the people looking for one invoice. You're talking about the bookkeepers this time. Would you like to see what they asked for?”
 
-Yes, I would.
+I'd want that experience available to anyone designing the next screen. I'd also want to be able to correct the advice if we learned something new. A decision made after watching a handful of customers shouldn't automatically become a rule for every product I own.
 
-And if I subsequently discovered that we'd drawn the wrong conclusion, I'd want the correction to travel at least as far as the original advice.
-
-## How far should a lesson travel?
-
-I'd like the next person designing a screen to benefit from what we learned. I'd be less enthusiastic about letting the software reorganize every product I own on the strength of one afternoon watching somebody look for an invoice.
-
-There's a judgement call in there about where experience applies. For the time being, I'm quite happy to keep my name against that decision.
-
-But I'm intrigued by something else the bookkeeper said.
+One comment from the bookkeeper deserves a closer look.
 
 “I spend the first morning of every month collecting the same paperwork from the same twelve companies.”
 

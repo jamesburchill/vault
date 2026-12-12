@@ -21,11 +21,9 @@ canonical_url: ""
 
 I have three perfectly good businesses for you.
 
-Each one needs its owner for about an hour a month. You can run all three from home. The customers pay promptly and the work is quite pleasant.
+Each one needs its owner for about an hour a month. You can run all three from home and the customers pay promptly.
 
-Interested?
-
-There's one small detail. They all need you between nine and ten on the first Monday of the month.
+There's one detail I left out. They all need you between nine and ten on the first Monday of the month.
 
 I suspect you'd have asked me about the revenue before you asked me about the calendar.
 
@@ -51,7 +49,7 @@ I'm using the phrase to describe how I'd like to spend my working day. I'll leav
 
 I'd like to own a collection of small businesses. Each should be able to go about its ordinary affairs while I decide where to invest my time and money, which promises I'm prepared to make and when to call in somebody better qualified than I am.
 
-There will be other people involved. Customers, suppliers, specialists and quite possibly someone who knows a great deal more about bookkeeping than I do.
+I'd still work with customers, suppliers and specialists. For a start, I'd want someone who knows more about bookkeeping than I do.
 
 The interesting constraint is that there's only one of me available to make the decisions I've reserved for myself.
 
@@ -59,9 +57,7 @@ How do I decide which of those three calls to take first?
 
 ## Can the driver leave?
 
-Well, where's he going?
-
-If the address in question is his last stop and the first delivery is two hours away, he may be able to leave at ten quite happily. I'd better make sure there's a safe place for him to get the correction before he needs it.
+If the address in question is his last stop and the first delivery is two hours away, he may be able to leave at ten as planned. I'd better make sure there's a safe place for him to get the correction before he needs it.
 
 Meanwhile the management meeting starts in ten minutes. Somebody's about to present a spectacular increase in sales that may have considerably more to do with a spreadsheet than with the sales department.
 
@@ -69,7 +65,7 @@ I'd take that call.
 
 You might choose differently. What interests me is how little help I got from knowing which company was the most profitable last quarter.
 
-I'd like to know who is waiting, what they're about to do and how long I've got before the decision becomes rather difficult to undo.
+I'd like to know who is waiting, what they're about to do and how long I've got before the decision becomes difficult to reverse.
 
 There's another question I'd ask on Tuesday. Why was I the only person who could deal with a change of address?
 
@@ -79,13 +75,13 @@ Suppose somebody offers me another little business. It's profitable, the custome
 
 “Tell me about the last three times you had to drop everything,” I say.
 
-I'd be quite interested in the answers. I'd be even more interested if he had to get his diary out and go back eighteen months to find the third one.
+If the owner had to go back eighteen months to find the third occasion, I'd be interested. If all three happened last Monday, I'd like to know why.
 
-We tend to talk about the benefits of sharing resources across a group of companies. I'm beginning to think the most useful thing my companies could share is an appreciation of how inconvenient it is when they all need the same resource at once.
+Revenue and expenses tell me a great deal about a business. The owner's calendar tells me something else.
 
-Before I get carried away assembling my little empire, I'd like to see how well I can do this with one business.
+**Which decisions am I buying along with it?**
 
-In fact, I'll settle for one promise.
+Before I add another business, I'd like to see how well I can delegate one of those decisions in a business I already own.
 
 ---
 

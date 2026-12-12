@@ -20,19 +20,13 @@ canonical_url: ""
 
 *Part 4 of the Synthetic Enterprise Architecture series*
 
-If I tell you on Monday that I'll send you a proposal by Friday, when do you start wondering where the hell it is?
+On Monday I promise to send you a proposal by Friday. Friday afternoon rolls around and you check your inbox.
 
-Probably sometime Friday afternoon.
+Still no proposal.
 
-Now, what happened in your inbox at that precise moment to make you think of me?
+If I were automating your email, I'd probably start by deciding what to do when a message arrives. In this case, the email that deserves your attention is the one that didn't.
 
-Absolutely nothing.
-
-You remembered a commitment I'd made, glanced at the clock and realized you were still waiting.
-
-I find that rather interesting because, if I were automating your inbox, one of the first things I'd probably do is set up a rule to trigger a workflow when an email arrives.
-
-In this particular instance, the email that deserves your attention is the one that didn't.
+You remembered my commitment. Would your software?
 
 ## Where does the next piece of work come from?
 
@@ -58,19 +52,13 @@ At 9:12, Bookkeeper Bound still has no confirmation that the entry was added.
 
 That's what I mean by **drift** in this example. What's happening has diverged far enough from what I expected to warrant a closer look.
 
-So, what should my Synthetic Enterprise Architecture (SEA) do about it?
-
-Well, if I'd simply told it to make sure every receipt ended up in the spreadsheet, it might have another go at adding the expense.
-
-Which could be a bloody nuisance if the expense was already there.
+The obvious thing to do is try again. If the expense is already there, we've just entered it twice.
 
 ## How do you know it's missing?
 
-Suppose the spreadsheet accepted the entry at 9:03, but the connection dropped before Bookkeeper Bound received confirmation.
+Suppose the spreadsheet accepted the entry at 9:03, but the connection dropped before Bookkeeper Bound received confirmation. The customer can see the expense. All my software knows is that it's still waiting for an answer.
 
-From the customer's perspective, everything worked beautifully.
-
-From my end, I've got an outstanding receipt and a piece of software keen to have another crack at it.
+I'd want Synthetic Enterprise Architecture (SEA) to check before doing anything that could change the customer's records.
 
 Now consider three possible results of checking the spreadsheet using the receipt's unique reference.
 
@@ -80,31 +68,21 @@ Now consider three possible results of checking the spreadsheet using the receip
 | The entry is absent and the original attempt has definitively failed. | Retry once if authorized, using the same reference, then verify the result. |
 | The spreadsheet can't be reached. | Keep the outcome open, schedule a bounded recheck and escalate if it remains unresolved. |
 
-The bit I particularly care about is the third row.
+The third row is easy to overlook.
 
 **"I couldn't find it" and "I couldn't look" are two very different answers.**
 
-I'd like my business to know the difference.
-
 ## One receipt or forty-seven?
 
-At 9:13, suppose SEA discovers another 46 overdue receipts. They belong to different customers, and every one of them went through the same spreadsheet connection.
+At 9:13, suppose SEA discovers another 46 overdue receipts. All 47 went through the same spreadsheet connection.
 
-How many jobs have we got?
+We have 47 promises to keep and possibly one problem to investigate.
 
-I'd argue we've got 47 promises to keep and, quite possibly, one problem to investigate.
-
-I'd like SEA to open one investigation, associate all 47 receipts with it and check what those transactions have in common. If the evidence points elsewhere, it can split the investigation.
-
-Now we have a practical reason to let the organizational structure emerge at runtime. The work required to reconcile one missing confirmation is quite different from the work required to investigate a service interruption affecting dozens of customers.
-
-Here's where it gets interesting.
+I'd start by looking at what those transactions have in common. If the evidence points to more than one cause, we can divide the work accordingly. That's a practical example of letting the work determine how we organize ourselves.
 
 At 9:25, the connection comes back up. A test receipt goes through perfectly. The dashboard turns green.
 
-Are we done?
-
-I'd like to see what happened to the original 47 receipts.
+That tells me we can process a new receipt. I'd still like to see what happened to the original 47.
 
 ## When does the work end?
 
@@ -122,9 +100,7 @@ Which brings me back to that proposal I promised you on Monday.
 
 By Friday afternoon, your AI assistant might have checked your inbox, looked for a revised delivery date and drafted a polite reminder.
 
-I'd be quite happy for it to do all three.
-
-Whether you're happy for it to send me the email is another matter entirely.
+I'd be happy for it to draft the reminder. Before it sends me an email on your behalf, there's one more question.
 
 **Who gave it permission to do that?**
 

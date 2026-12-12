@@ -20,29 +20,19 @@ canonical_url: ""
 
 *Part 3 of the Synthetic Enterprise Architecture series*
 
-Suppose I gave you all the source code for Bookkeeper Bound.
+If I gave you the source code for Bookkeeper Bound, you could work out what happens when someone emails a receipt.
 
-You could read through it and work out what happens when someone emails a receipt.
+Where would you look to find out how much I'm prepared to spend to acquire a customer? Or how many customers I'm prepared to lose in a month before I want someone to investigate?
 
-Where would you look to find out how much I'm prepared to spend to acquire that customer?
-
-Or how many customers I'm prepared to lose each month before I want someone to find out what the hell's going on?
-
-I suspect at some point you'd pick up the phone and ask me.
-
-Which is a little inconvenient, considering I'm trying to build a business that can operate without constantly having to ask me what to do.
+You'd probably ask me. That's a problem if I'm trying to build a business that can operate while I'm away.
 
 ## What's still in my head?
 
 I started this series [wondering why we were giving AI agents job descriptions](/content/2026/12/dont-copy-the-form-understand-the-principle/). That led me to ask whether [the structure of an organization could be a runtime decision](/content/2026/12/what-if-your-organizational-structure-was-a-runtime-decision/).
 
-That second question left me with a rather interesting design problem.
+If the team and the way it works can change with each assignment, what does the business need to remember?
 
-If the people, processes and even the organizational structure can change from one assignment to the next, what has to stay put?
-
-Or, to put it another way, **what's the minimum viable specification of a business?**
-
-I decided to try writing one.
+I decided to try writing a minimum viable specification for one of my own businesses.
 
 ## A shoebox full of receipts
 
@@ -66,11 +56,9 @@ In `business.yaml`, I described Bookkeeper Bound. Who it's for, what we're promi
 
 The third file, `strategy.yaml`, describes what to try next, under what circumstances and when to stop.
 
-That third file is the one I'd be quite happy to let SEA revise within the authority I've given it.
+I'd give SEA some latitude to revise the strategy. I'd reserve the right to change the company's rules and the promises we've made to our customers.
 
-I'm considerably less enthusiastic about letting it edit the other two.
-
-For example, if I set a customer retention target and the business misses it, I'd like SEA to investigate. I'd be rather annoyed if it simply amended the target.
+For example, if we miss our customer retention target, I want SEA to investigate. Lowering the target would certainly improve the report. I'd still like to know why the customers left.
 
 **That's what I mean by Business as Code.** I want to express enough of my decisions as an owner that software can apply them, show me what it did and tell me when it's run out of authority.
 
@@ -122,25 +110,15 @@ Imagine SEA follows that trail and discovers people are struggling to forward re
 
 Within the authority I've given it, SEA could draft clearer instructions, put together a test and tell me what evidence would justify changing the product.
 
-Now suppose it comes back with a much better idea.
+Suppose it also suggests we offer to do our customers' bookkeeping.
 
-"James, why don't we offer to do their bookkeeping for them?"
-
-Well, perhaps we should.
-
-But somewhere between helping people organize their receipts and agreeing to do their books, we've changed the business.
-
-I'd quite like to be in that meeting.
+That might be a good idea. It's also a different business. I'd want to make that decision myself.
 
 ## A useful test
 
-I'm tempted to try a little experiment with every business I own.
+Give someone your operating instructions and a month's worth of figures. Ask them what they'd do on Monday morning, what they're authorized to do and when they'd need to call you.
 
-Give someone the operating instructions and a month's worth of figures. Ask them what they'd do on Monday morning, what they're allowed to do about it and at what point they'd need to call me.
-
-Every time I have to say, "Oh, I should probably have mentioned that," I've found another piece of the business that's still running in my head.
-
-I suspect I've got quite a bit of code to write.
+Every time you say, “Oh, I should probably have mentioned that,” you've found another piece of the business that's still running in your head.
 
 ---
 

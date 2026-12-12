@@ -20,134 +20,55 @@ canonical_url: ""
 
 *Part 2 of the Synthetic Enterprise Architecture series*
 
-Earlier today, I [published an article](/content/2026/12/dont-copy-the-form-understand-the-principle/) questioning whether we're making the same mistake with AI that early inventors made with flight.
+In [the first article](/content/2026/12/dont-copy-the-form-understand-the-principle/), I questioned the wisdom of giving AI agents job descriptions. Then I took another look at the business I was designing.
 
-Leonardo da Vinci studied birds and designed flying machines that flapped their wings.
+I'd already given it departments.
 
-We've been studying human organizations and designing AI agents with job descriptions.
-
-My contention was that we should understand the underlying principles of what we're trying to accomplish before copying the structures we've historically used to accomplish it.
-
-Then OpenAI released GPT-6.3 Astra.
-
-Well, that was interesting timing!
+The timing of OpenAI's GPT-6.3 Astra release gave me a reason to revisit that decision.
 
 One of the features that caught my attention was [Persistent mode](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra), which OpenAI says allows AI to work independently on complex problems for extended periods, sometimes exceeding 24 hours.
 
-And it got me thinking about the implications for something I've been designing.
-
 ## The synthetic enterprise
 
-I've been exploring the idea of creating an entirely synthetic organization.
+My original idea was to see how far I could go running a business with AI agents. I'd be the chairman, president and CEO. The agents would handle marketing, sales, research, product development, finance and customer service.
 
-I'd be the chairman, president and CEO. Every other function within the business would be performed by AI agents.
+I'd worked out what each division would need to know, which tools it could use and to whom it would report. A business in a box, if you like.
 
-Marketing, sales, research, product development, finance, customer service, operational oversight, etc.
+Then I asked myself why I needed a marketing department.
 
-Each division would have specialized agents, appropriate tools, shared knowledge, defined responsibilities and reporting structures.
+I need customers. Depending on the circumstances, the best way to get the next ten might be to call twenty people who already know what I do. I'm going to look a little silly assembling an entire marketing department to remind me to pick up the phone.
 
-Essentially, a business in a box.
+## Let the assignment determine the work
 
-I've spent quite a bit of time thinking through the architecture.
-
-And now I'm questioning some of my own design decisions.
-
-## Why does my business need a marketing department?
-
-It needs customers.
-
-Why does it need a sales department?
-
-It needs revenue.
-
-Why does it need a research department?
-
-It needs actionable intelligence.
-
-Why does it need a management hierarchy?
-
-It needs coordination, governance and accountability.
-
-See where I'm going with this?
-
-We've become so accustomed to organizing human capabilities into functional groups that we're carrying those assumptions into the design of synthetic organizations.
-
-But what happens when the intelligence performing the work can dynamically acquire context, access tools, invoke specialized capabilities, create additional agents, evaluate results and adjust its approach?
-
-Why am I deciding in advance how many artificial employees I need?
-
-## A different architectural approach
-
-As a systems architect, I'm increasingly interested in separating the persistent elements of a business from its temporary operational requirements.
-
-The persistent elements might include:
-
-- Business purpose and objectives
-- Institutional knowledge and memory
-- Available tools and capabilities
-- Financial resources and budgets
-- Policies and operating constraints
-- Decision-making authority
-- Governance and accountability
-- Performance metrics and feedback
-
-Everything else could potentially be dynamic.
-
-Imagine giving such a system an objective.
+Here's an example of an objective I might give the business.
 
 **Acquire ten new customers for Product X within 30 days, with a maximum acquisition cost of $250 per customer.**
 
-The system evaluates its available resources, existing knowledge, previous results and operating constraints.
+Suppose the last ten customers came from referrals. I'd want to know who referred them, why they bought and whether the people who made those introductions would be willing to make another one.
 
-It determines what research is necessary, which strategies to explore, what capabilities to invoke, which activities can run concurrently and where human approval is required.
+Now suppose we're entering a market where nobody knows us. Same objective. Same budget. Very different assignment.
 
-Perhaps it creates three specialized agents.
+In the first case, the information we need may already be in our customer records. In the second, we'll have to do some research before we can even decide whom to approach.
 
-Perhaps it creates thirty.
+Why would I decide how many AI agents to assign to either job before I knew which situation I was dealing with?
 
-Perhaps it doesn't need to create any.
+In software development, we use the term *runtime* for the period when a program is executing. A decision made at runtime can take into account information that wasn't available when the program was written.
 
-As circumstances change, it reorganizes itself accordingly.
+**What if we could do that with the organizational structure of a business?**
 
-When the objective is complete, the temporary operational structure is dissolved, while the knowledge, decisions, results and lessons learned are retained.
+## What stays in place?
 
-The next objective may require an entirely different configuration.
+The business still needs a purpose, a budget and a record of what it's tried. Somebody has to define the limits of its authority and take responsibility for the results.
 
-Which raises a rather fascinating question.
+I'd like the software to have some latitude in how it assembles the people, tools and AI capabilities required for a particular assignment. Once the work is done, we can disband the team and keep what we learned.
 
-**What if the organizational structure itself became a runtime decision?**
+There's an important qualification here. If I authorize the business to research prospective customers, I haven't necessarily given it permission to contact them.
 
-## Management becomes governance
+I'd also want to know how it calculated the acquisition cost. If it spent $2,500 and acquired five customers, it stayed within the amount I'd have been prepared to spend for ten. It also paid twice as much per customer as I'd authorized.
 
-Of course, increased autonomy introduces its own challenges.
+That's where my interest in systems architecture meets my interest in running a business. I need a way to express those decisions precisely enough for software to apply them.
 
-Intelligence can make mistakes. It can pursue poorly defined objectives, consume unnecessary resources, misinterpret instructions and operate beyond its intended authority.
-
-The more capable these systems become, the more important the surrounding architecture becomes.
-
-Independent verification, financial controls, permission boundaries, audit trails, exception handling and human oversight become fundamental design considerations.
-
-And, of particular interest to me, so does drift detection.
-
-How do we determine whether an autonomous system is still pursuing the original business objective, operating within its authority and producing the intended results?
-
-That's a rather interesting problem in its own right.
-
-## We're still learning to fly
-
-GPT-6.3 Astra won't suddenly make the autonomous enterprise a solved problem.
-
-But each successive improvement in reasoning, persistence, tool use and autonomous execution gives us another reason to revisit our architectural assumptions.
-
-Perhaps the most valuable application of AI in business will be its ability to organize and reorganize resources around an objective in ways we would never have considered.
-
-Imagine a business with a permanent purpose, persistent memory, defined governance and a continuously evolving operational structure.
-
-A business that effectively redesigns how it works as circumstances demand.
-
-Now that's an interesting architectural challenge.
-
-And one I intend to explore.
+It turns out I have a lot more of those decisions in my head than I realized.
 
 ---
 

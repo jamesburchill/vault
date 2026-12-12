@@ -25,21 +25,15 @@ I believe you.
 
 Who's going to answer the phone on the first working day of January when the bookkeeper can't get into one of her clients' accounts?
 
-There's a tendency, particularly among those of us who enjoy building things, to get a little vague about January.
+I enjoy building things. It's easy to get so involved in what I can have ready by Friday that I overlook what I've committed to doing in January.
 
 Let's go back to [our bookkeeper and her twelve clients](/content/2026/12/can-a-business-learn-from-its-own-experience/). Every month she spends a morning chasing paperwork. Our existing business supplies precisely one of the documents she's after.
 
-Somewhere in the correspondence is a rather good description of a service she'd like somebody to provide.
+Her correspondence describes a recurring problem. Could the business that received those emails help create another business to solve it?
 
-Could the business receiving that correspondence create the service?
+## When do I have a second business?
 
-## What would constitute a birth?
-
-Suppose the software comes up with a lovely name, registers a domain, produces a logo and writes a convincing sales letter.
-
-How many businesses do I have?
-
-I'd say I still have one, although my renewal notices would suggest otherwise.
+Suppose the software suggests a name, registers a domain, produces a logo and writes a sales letter. As far as I'm concerned, I still have one business and another renewal notice.
 
 Now suppose I call the bookkeeper and ask what she'd like to find on her desk when she comes in on the first Monday of the month.
 
@@ -47,7 +41,7 @@ Now suppose I call the bookkeeper and ask what she'd like to find on her desk wh
 
 That's interesting. I was about to build her a bigger filing cabinet.
 
-She tells me she's quite happy with the way the documents are stored. What takes the time is working out which ones she still needs to chase. If somebody could give her that list, she could make three calls before breakfast and get on with her day.
+She's happy with the way the documents are stored. What takes the time is working out which ones she still needs to chase. If somebody could give her that list, she could make three calls before breakfast and get on with her day.
 
 I can imagine trying that with a sheet of paper and a pencil.
 
@@ -57,9 +51,7 @@ Let's say we agree on a price for a small trial using a set of records she's ent
 
 The following month, she asks me to do it again.
 
-Somewhere between the logo and that second phone call, things got considerably more interesting.
-
-I now have a customer, a promise with a due date and some idea of what it costs me to keep it. I've also acquired a very inconvenient appointment on the first Monday of every month.
+I now have a customer, a promise with a due date and some idea of what it costs me to keep it. I've also committed myself to the first Monday of every month.
 
 Do I want twelve more of those appointments?
 
@@ -71,7 +63,7 @@ All three possibilities came from the same observation. Only one of them seems l
 
 I'd be happy to receive a short proposal explaining the recurring problem, who experiences it and what we've actually heard them say. I'd be particularly interested in the cheapest way to discover that nobody wants to pay us to solve it.
 
-I have enough ideas of my own to keep me busy for several lifetimes. A machine capable of talking me out of a few of them would be quite useful.
+I have plenty of ideas. I'd welcome some help deciding which ones to leave alone.
 
 There's a line I'd draw before we went any further. A customer who asks me for help finding an invoice has given me a reason to help her find an invoice. I'd have to ask her separately if she'd like to take part in a new venture.
 

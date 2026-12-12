@@ -21,83 +21,63 @@ canonical_url: ""
 
 How much would you pay to have Tuesday off?
 
-I left that question hanging at the end of [the last essay](/content/2026/12/who-gives-an-autonomous-business-permission/). I've since realized there's a fairly important detail missing.
+I left that question hanging at the end of [the last essay](/content/2026/12/who-gives-an-autonomous-business-permission/). My answer depends on what I had planned for Tuesday.
 
-Which Tuesday?
+If I have a full day of consulting booked, I can calculate what I'd give up by cancelling the appointments. If I've promised to take someone to lunch, my accounting software can tell me what I paid for lunch. It can't tell me what it was worth to be there.
 
-If it's the Tuesday I have a full day of consulting booked, I can put a price on cancelling the appointments. If it's the Tuesday I promised to take someone to lunch, you're going to have a hell of a time finding the value of that lunch in my accounting software.
-
-Both answers matter to me. I'd like to keep them in separate columns.
+Both answers matter to me. I'd keep them in separate columns.
 
 ## I can save you eight hours a month
 
-Suppose you offer to automate a piece of my business.
+Suppose I handle 120 enquiries a month. They take an average of four minutes each, or eight hours in total. You offer to automate the work for $180 a month.
 
-Every month I deal with 120 enquiries. Each takes me four minutes. You can do the whole lot for $180 a month.
+At $22.50 an hour, I'm interested.
 
-Eight hours for $180. At $22.50 an hour, I might be tempted to give you my credit card before you've finished the demonstration.
+Then you mention that you'll refer about twenty enquiries back to me. Before I sign up, I'd like to know which twenty.
 
-Then I ask what happens to the ones you can't handle.
+Let's use some illustrative figures.
 
-“Oh, we send those to you.”
+| Enquiries | Time per enquiry | Total |
+|---|---:|---:|
+| 100 routine requests | 2 minutes | 200 minutes |
+| 20 requests requiring my attention | 14 minutes | 280 minutes |
+| **120 requests** | **4 minutes on average** | **480 minutes** |
 
-Fair enough. How many?
+If the software handles all the routine requests, it saves me three hours and twenty minutes. I'm paying $54 an hour for the time I've recovered.
 
-“About twenty.”
-
-Which twenty?
-
-You can probably see where this is going.
-
-Let's say the hundred straightforward enquiries took me two minutes apiece. The remaining twenty took fourteen minutes each. There's my original eight hours.
-
-You've saved me three hours and twenty minutes. At $180, I'm now paying $54 for each hour I've recovered.
-
-And if it takes me an hour a month to check the work and sort out the occasional misunderstanding, I'm down to two hours and twenty minutes. Roughly $77 an hour.
+Allow an hour a month to check the work and correct the occasional mistake. That leaves me two hours and twenty minutes, at roughly $77 an hour.
 
 You haven't changed your price once.
 
-## There's something odd about those two hours
+## Can I have those hours on Tuesday morning?
 
-Can I have them on Tuesday morning?
+I'd like to sit down and write for a couple of hours without interruption. Saving me two minutes at a time, spread over twenty working days, may do very little for my manuscript.
 
-I'd quite like to sit down and write for a couple of hours without interruption.
+On the other hand, suppose the system can identify which enquiries can safely wait until after lunch. If that gives me a few uninterrupted mornings each month, I'm prepared to pay more for the service.
 
-If you save me two minutes at a time, scattered over twenty working days, there's a reasonable chance I'll spend the proceeds looking at my phone.
-
-On the other hand, if all twenty difficult enquiries can wait until I've finished lunch, I may have just bought myself twenty uninterrupted mornings.
-
-I'd pay considerably more for the second arrangement. Interestingly enough, you could supply it by doing exactly the same amount of work.
-
-You'd have to know which customer could afford to wait.
+The number of enquiries it answers could be exactly the same.
 
 ## Who got the saving?
 
-Imagine the software now replies to every enquiry in thirty seconds. My involvement drops to almost zero. The monthly report is marvellous.
+Suppose the software replies to every enquiry within thirty seconds. The monthly report shows a dramatic improvement in response time.
 
-One customer has had four replies and is still trying to get a copy of an invoice.
+One customer has had four replies and is still waiting for a copy of an invoice.
 
-How much did we save on that one?
+I'd measure the time it took for that customer to get the invoice. I'd include the four replies, the time someone spent sorting out the conversation and the call I eventually took because the customer had my number.
 
-I'd like to follow the enquiry all the way to the point where the customer has the invoice. Include the four replies, the time somebody spends untangling the conversation and the call I eventually get because the customer knows my number.
-
-Otherwise, there's a rather attractive business available to anyone willing to transfer their labour costs to their customers.
-
-That's one reason I'm interested in the economics of a synthetic enterprise. Software gives me considerable freedom to rearrange who does the work. It also gives me considerable freedom to fool myself about where the work went.
+It's surprisingly easy to reduce your own workload by giving your customers more work to do.
 
 ## Would I buy it?
 
-For the purposes of this little exercise, all the figures are invented. Here's the question I'd take into a real trial.
+The figures in this example are hypothetical. In a trial, I'd want to know what happened to the time I recovered. Did I take on another consulting assignment, finish the manuscript or keep my lunch appointment?
 
-**What did I actually do with the time I got back?**
+I'd also want to read those twenty enquiries.
 
-If I took on another piece of paid work, I can look at what I earned after expenses. If I got the writing done, I can show you the manuscript. If I took Tuesday off, I can show you a very nice photograph of my lunch.
+If fifteen customers needed help finding their invoices, I'd ask each of them to show me where they looked. If they all went to the same page and the download button was somewhere else, I'd have a better use for the next $180.
 
-I'd also like to know whether those twenty awkward enquiries are still turning up every month.
+**Move the button.**
 
-Because if fifteen of them are people trying to find the same invoice, I have a much better use for the next $180.
-
-I'd like somebody to move the bloody button.
+Sometimes the most effective automation is eliminating the need for the work in the first place.
 
 ---
 

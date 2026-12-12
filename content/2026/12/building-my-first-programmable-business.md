@@ -21,15 +21,11 @@ canonical_url: ""
 
 “Move my Tuesday reminder to nine.”
 
-That's a rather modest opening for an article entitled *Building My First Programmable Business*.
+It sounds like a simple request. If you were standing beside me, I'd probably know which Tuesday you meant and whether you wanted the reminder at nine in the morning or nine at night.
 
-I could have gone with a photograph of a yacht and a paragraph about earning money in my sleep. Unfortunately, I'd still have to explain what happened to the reminder.
+Software needs enough information to make the same decision. It also needs to leave Friday's reminder alone.
 
-So let's start there.
-
-Which Tuesday? Nine in the morning or nine at night? Nine where? And what happened to the reminder I had scheduled for Friday?
-
-If I can't tell you with some confidence what the business did with that sentence, I'm going to have a difficult time convincing you to let it look after anything more important.
+That's where I decided to start.
 
 ## The part I can show you
 
@@ -41,37 +37,29 @@ RememberThis.Email is my first engineering pilot. The question I wanted to explo
 
 Imagine we've already established that you mean 9 a.m. next Tuesday in Toronto. You get a reassuring reply confirming exactly that.
 
-Wonderful. What time did we actually store?
+The reply tells you what the software said it did. I'd like to check the time it actually stored.
 
 In a simulation, we deliberately supplied an incorrect time. The independent check caught the discrepancy. Once the time was corrected, the check passed and the alert closed. We also checked that the other reminder stayed put.
 
-I'm pleased with that result. If you ask me whether the email arrived in your inbox at nine, I'll need different evidence.
-
-You can see why I started small.
+That gives me evidence that we can detect a scheduling error in the simulation. To establish whether the email reached your inbox at nine, I'd need to check delivery separately.
 
 ## The part you can play with
 
 Open [the Bookkeeper Bound example](https://theprogrammablebusiness.com/#bookkeeper-bound) and move the slider to two. Then move it to three.
 
-Keep an eye on the revenue.
+In this simulation, we start the month with a hundred paying customers and replace every customer who leaves. The price and customer figures are illustrative. Monthly recurring revenue stays at $1,995.
 
-In this illustration, we start the month with a hundred customers. Every customer who leaves is replaced. The price is made up for the exercise, as are the customer numbers.
+At two departures, the software proposes testing how we explain receipt forwarding to prospective customers. At three, the recommendation changes. I'd like to investigate whether the customers who left ever saw their first receipt appear in the spreadsheet.
 
-At two departures, the proposed experiment concerns how we explain the service to prospective customers. At three, I'd like to find out what happened to the people we already had.
+The slider tells you exactly when I'd start asking that question. It can't tell you why anyone left.
 
-Did they ever see their first receipt appear in the spreadsheet?
-
-I have absolutely no idea. That's why it's a question.
-
-What you're watching is a decision I made in advance about when I'd want to investigate. You can disagree with the figure, move the slider back and forth and see precisely where my decision takes effect.
-
-I'd much rather have that argument with you now than have it after we've spent a month attracting customers to a service they're having trouble using.
+You may disagree with my choice of 3%. Good. We can discuss the business decision and see what changing it would do before we spend money acting on it.
 
 ## What would convince me?
 
 I'd like to take a particular Tuesday off.
 
-On Wednesday, I'd sit down with my coffee and pick one customer at random. Preferably someone for whom something went wrong.
+On Wednesday, I'd pick one of the cases where something went wrong and review it over coffee.
 
 I'd want to be able to follow the story from the customer's original request through to the point where we could both agree the matter was settled.
 
@@ -89,7 +77,7 @@ I haven't established all of that. A successful check and a working illustration
 
 I opened [the first essay](/content/2026/12/dont-copy-the-form-understand-the-principle/) with a flying machine.
 
-I've spent the intervening nine essays wondering how much of the organization chart, the meeting schedule and the job description we'd invent all over again if we started with the job the customer wanted done.
+I've spent this series wondering how much of the organization chart, the meeting schedule and the job description we'd invent all over again if we started with the job the customer wanted done.
 
 I keep coming back to the same little test.
 
