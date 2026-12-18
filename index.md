@@ -49,14 +49,10 @@ I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepr
 
 ## From the Workbench
 
-[RememberThis.Email](/projects/#rememberthis) and [Bookkeeper Bound](/projects/#bookkeeper-bound) both start with a forwarded email. One gives you a reminder. The other gives you a spreadsheet entry.
+[Explore the project notes](/projects/) to see which decisions I tested, which I simulated and what remains an open question.
 
-[Driftinel](/projects/#driftinel) and [Telemetry Sentinel](/projects/#telemetry) tackle a different problem. How soon would you know if a promise went unfulfilled or a device stopped reporting?
+## Commercial Enquiries
 
-[Explore the projects and the writing behind them](/projects/)
-
-## Work With Me
-
-If your business has outgrown its systems, [see how I can help through James Media Group](https://jamesmediagroup.ca/services/).
+I consider selected projects through [James Media Group](https://jamesmediagroup.ca/services/). Tell me which decision is slowing you down.
 
 {% include "follow.njk" %}

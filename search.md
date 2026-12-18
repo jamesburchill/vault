@@ -12,7 +12,7 @@ Find articles by title, project, format, subject, topic or publication date. Not
   <form class="search-form" role="search" data-search-form>
     <label for="vault-search-query">Search terms</label>
     <div class="search-control">
-      <input id="vault-search-query" type="search" name="q" autocomplete="off" placeholder="Try field note, Bookkeeper Bound, agents…" data-search-input>
+      <input id="vault-search-query" type="search" name="q" autocomplete="off" placeholder="Try field note, delegated authority, agents…" data-search-input>
       <button type="submit">Search</button>
     </div>
   </form>

@@ -20,13 +20,13 @@ const formats = [
   { id: "case-studies", name: "Case Study", title: "Case Studies", intro: "A closer look at a specific problem, the choices made and the results so far." }
 ];
 const projects = [
-  { id: "rememberthis", name: "RememberThis.Email", url: "https://rememberthis.email/", text: "Forward a booking or bill and get a reminder in your inbox." },
-  { id: "bookkeeper-bound", name: "Bookkeeper Bound", url: "https://bookkeeperbound.com/", text: "Email a receipt and see the details in your expense spreadsheet." },
-  { id: "driftinel", name: "Driftinel", url: "https://driftinel.com/", text: "Find commitments in approved email accounts and review the messages behind them. Invite-only pilot." },
-  { id: "telemetry", name: "Telemetry Sentinel", url: "https://telemetrysentinel.com/", text: "Plan monitoring for changing conditions, power interruptions and devices that go quiet." },
+  { id: "rememberthis", name: "RememberThis.Email", historical: true, url: "/projects/#rememberthis", text: "Engineering pilot. Could a change to one reminder leave another untouched?" },
+  { id: "bookkeeper-bound", name: "Bookkeeper Bound", historical: true, url: "/projects/#bookkeeper-bound", text: "Simulated examples explore expense records, missing evidence and permission to act." },
+  { id: "driftinel", name: "Driftinel", historical: true, url: "/projects/#driftinel", text: "Project context for the question of how to recognize an unfulfilled commitment." },
+  { id: "telemetry", name: "Telemetry Sentinel", historical: true, url: "/projects/#telemetry", text: "Project context for the difference between a normal reading and a missing one." },
   { id: "programmable-business", name: "The Programmable Business", url: "https://theprogrammablebusiness.com/#essays", text: "Read all ten essays in order and try the interactive examples." },
   { id: "drift", name: "Because Drift Happens", url: "https://becausedrifthappens.com/", text: "Explore the gap between what you expected and what actually happened." },
-  { id: "jmg", name: "James Media Group", url: "https://jamesmediagroup.ca/services/", text: "Have a process that needs a second look? Explore the systems and automation work I do with established businesses." }
+  { id: "jmg", name: "James Media Group", url: "https://jamesmediagroup.ca/services/", text: "For selected commercial enquiries, describe the outcome and the decision that needs judgement." }
 ];
 const extraSubjects = {
   "dont-copy-the-form-understand-the-principle": ["programmable-business"],
