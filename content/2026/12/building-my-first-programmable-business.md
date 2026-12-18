@@ -33,7 +33,7 @@ I've been developing an idea I call [The Programmable Business](https://theprogr
 
 I've used two different examples in this series. It's worth being very clear about what each one tells us.
 
-RememberThis.Email is my first engineering pilot. The question I wanted to explore was whether a change to a reminder could be checked independently.
+I used RememberThis.Email for my first engineering pilot. The question I wanted to explore was whether a change to a reminder could be checked independently.
 
 Imagine we've already established that you mean 9 a.m. next Tuesday in Toronto. You get a reassuring reply confirming exactly that.
 

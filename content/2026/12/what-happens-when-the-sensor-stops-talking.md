@@ -37,7 +37,7 @@ There are at least three clocks involved. One tells you when the device took the
 
 I can refresh a page every five seconds and spend the entire morning looking at yesterday.
 
-## A test I’d put in the proposal
+## A test I’d run
 
 Suppose a test device normally reports once a minute. Agree in advance how many missing reports warrant a call. For this exercise, let’s say five.
 
@@ -49,6 +49,6 @@ Did the warning disappear?
 
 The connection has done something useful. It’s delivered a piece of history. I’m still waiting to find out what’s happening now.
 
-That distinction affects how I’d scope a Telemetry Sentinel project. I’d ask the person responsible for the site how long they could reasonably go without a fresh observation and what they’d do when that time was up.
+I used Telemetry Sentinel as an example of why the age of a reading matters. I’d ask the person responsible for the site how long they could reasonably go without a fresh observation and what they’d do when that time was up.
 
 It’s a surprisingly productive conversation to have before anyone orders a sensor.

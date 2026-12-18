@@ -48,7 +48,7 @@ Whether it can send a reminder on Tuesday depends on what you authorized. “Fol
 
 Let's go back to the 47 receipts we were investigating in the last article.
 
-Suppose I give the software running Bookkeeper Bound permission to issue a $20 credit to a customer inconvenienced by a service interruption.
+Suppose, in the Bookkeeper Bound simulation, I give the software permission to issue a $20 credit to a customer inconvenienced by a service interruption.
 
 How much money have I just authorized it to spend?
 

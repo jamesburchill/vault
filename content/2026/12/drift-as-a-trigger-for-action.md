@@ -40,7 +40,7 @@ It occurred to me that every time I specify what I expect to happen, I'm also gi
 
 ## About that first receipt
 
-In the last article, I used Bookkeeper Bound to explore why customers might be leaving. One question I wanted answered was whether they'd ever seen their first receipt appear in their spreadsheet.
+In the last article, I used a Bookkeeper Bound simulation to explore why customers might be leaving. One question I wanted answered was whether they'd ever seen their first receipt appear in their spreadsheet.
 
 Why wait until they cancel to ask?
 

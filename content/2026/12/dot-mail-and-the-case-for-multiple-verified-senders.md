@@ -34,7 +34,7 @@ Say a supplier sends a revised quote to one of my business inboxes. I’d like t
 
 That’s what I mean by *email as a control plane*. An ordinary email can start a workflow, carry the material the agent needs and bring the result back.
 
-> Side note: I’ve built multiple products around this simple idea: email is commonplace, easy to use and everyone has at least one account. So using email to “control your AI agent” seemed natural to me. Check out my latest product [https://RememberThis.email](https://rememberthis.email) - it does pretty much what you expect. It’s free to try with no card required.
+> I explored the same idea with RememberThis.Email, an earlier reminder project. If the message I wanted to be reminded about was already in my inbox, why couldn’t I just forward it?
 
 ## What Each Address Can Ask Bailey to Do
 

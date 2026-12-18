@@ -31,13 +31,13 @@ What do I want when the month is over?
 
 A spreadsheet I can open, inspect and hand to somebody else. If I have a question about an entry, I’d like to be able to settle it without holding a séance.
 
-That explains two fairly unremarkable design decisions behind Bookkeeper Bound. You can forward a receipt from your email account, and you get an Excel workbook for the previous month on the first of the month.
+When I used Bookkeeper Bound as an example, I started with two assumptions. I’d forward receipts by email and, on the first of the month, I’d get an Excel workbook for the previous month.
 
 The interesting question is what happens in between.
 
 ## Try it with three pieces of paper
 
-Here’s a little exercise I’d use to evaluate any receipt system, including mine.
+Here’s a little exercise I’d use to evaluate any receipt system.
 
 Take a restaurant receipt showing $46. Put the card slip showing $54 beside it. Now add the emailed copy of the restaurant receipt.
 

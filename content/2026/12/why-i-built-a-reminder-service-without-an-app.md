@@ -33,7 +33,7 @@ Then, when the alert goes off, I get to look for the email.
 
 There’s a certain irony in typing information into one piece of software so it can remind me to go looking for it in another.
 
-That’s why I like forwarding the message. With RememberThis.Email, the booking is already in front of me. I forward it to my reminder address and the reminder comes back by email. There’s a website, of course. I’m quite happy if you have very little occasion to visit it.
+That’s why I tried forwarding the message when I built RememberThis.Email. The booking was already in front of me. The idea was to forward it to a reminder address and have it come back by email.
 
 ## Here’s the bit I’d test
 
@@ -43,4 +43,4 @@ Watch what happens to Wednesday’s reminder.
 
 If it’s still sitting there waiting to be helpful, we’ve just made it considerably easier to lose money.
 
-That’s the part of the product I find interesting. Getting a date out of an email makes for a lovely demonstration. Keeping the reminder useful when somebody changes their mind could keep me busy for quite a while.
+That’s the bit I still find interesting. Getting a date out of an email makes for a lovely demonstration. What happens to the old reminder when somebody changes their mind?

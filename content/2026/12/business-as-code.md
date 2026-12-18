@@ -32,11 +32,11 @@ I started this series [wondering why we were giving AI agents job descriptions](
 
 If the team and the way it works can change with each assignment, what does the business need to remember?
 
-I decided to try writing a minimum viable specification for one of my own businesses.
+I decided to try writing a minimum viable specification for a simulated business.
 
 ## A shoebox full of receipts
 
-Bookkeeper Bound is a product I'm developing for people who have every intention of keeping their expense records up to date.
+I used Bookkeeper Bound to simulate a business serving people who have every intention of keeping their expense records up to date.
 
 You know the ones. They buy something in February, pop the receipt somewhere safe and spend a perfectly good Sunday the following April trying to remember where that was.
 
@@ -64,7 +64,7 @@ For example, if we miss our customer retention target, I want SEA to investigate
 
 ## Same revenue. Different problem.
 
-We put together a small working example using synthetic data. The price and targets are illustrative. These figures aren't Bookkeeper Bound's actual sales.
+We put together a small working example using synthetic data. The price and targets are illustrative. The sales are simulated.
 
 Suppose a subscription costs CAD $19.95 a month. I start the month with 100 paying customers and I'd like to keep monthly customer churn below 3%.
 
@@ -102,7 +102,7 @@ A few lines of Python and a rule I'd supplied were enough to make that distincti
 
 The example didn't establish why anyone left. For all I know, every one of those customers had been happily forwarding receipts for six months. I'd want to check that before spending a penny redesigning the first five minutes of their experience.
 
-And there's the next piece of work. Find out whether the customers who left ever got as far as seeing their first receipt appear in the spreadsheet.
+In a real business, I'd want to know whether the customers who left ever got as far as seeing their first receipt appear in the spreadsheet.
 
 ## Who gets to change what?
 

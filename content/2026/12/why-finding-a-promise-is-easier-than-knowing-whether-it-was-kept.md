@@ -33,7 +33,7 @@ I might also have forgotten.
 
 Every one of those possibilities produces exactly the same evidence in the inbox.
 
-This is one of the reasons I’m interested in the wording of a Driftinel alert. A few words can turn a useful reminder into an accusation.
+That’s why I gave the wording of a Driftinel alert so much thought. A few words can turn a useful reminder into an accusation.
 
 Here’s the sort of note I’d be comfortable receiving.
 
@@ -51,7 +51,7 @@ Am I finished with Pat? Apparently not.
 
 A single tick beside “complete” loses something fairly important here. I’d like to close out Friday’s call and keep Monday’s in view. I’d also like the software to know how it found out about Monday, particularly if I was the one who told it.
 
-Driftinel’s invite-only pilot works with approved email accounts. Inevitably, some of the most useful information lives outside those accounts.
+The Driftinel pilot was limited to approved email accounts. Inevitably, some of the most useful information lives outside those accounts.
 
 If the software asks me a decent question on Monday morning, I can fill in the blank.
 
