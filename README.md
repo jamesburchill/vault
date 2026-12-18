@@ -257,7 +257,7 @@ a topic, check the subject list and update the curated paths when appropriate.
 `formats.njk` generates a page per format, including `/field-notes/`. New articles
 can specify `content_type` (Field Note, Essay, Experiment, Practical Guide or Case Study)
 and an optional `projects` list of IDs from `scripts/editorial.cjs`, for example
-`projects: [rememberthis]`. These appear in search, the project directory and
+`projects: [rememberthis]`. These appear in search, the Workbench at `/projects/` and
 article links. Historical overrides live in the same module. The default format
 is Essay. The noindex test placeholder stays out of subject and format listings.
 Keep unpublished drafts outside the public repository. For local draft previews
@@ -267,7 +267,7 @@ The article layout shows author, format, publication date and any explicit
 revision date. Article bodies are unchanged. `related_reading` can contain `{slug, reason}` entries, or `false`
 to suppress recommendations. Editorial selections take precedence over a fallback
 requiring two shared specific topics. Existing series/reading navigation suppresses
-additional recommendations. Source and provenance follow the reading actions.
+additional recommendations. The shared author note links to James’s professional site and JMG services. Source and provenance follow the reading actions.
 
 `_includes/follow.njk` keeps RSS visible. The GitHub Actions repository variable
 `VAULT_SUBSCRIBE_URL` points to https://subscribe.jamesburchill.com/ for double opt-in.

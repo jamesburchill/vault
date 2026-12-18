@@ -44,7 +44,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("layout", "layout.njk");
   eleventyConfig.addGlobalData("site", {
     name: "The Vault - James Burchill",
-    description: "Field notes by James Burchill on building intelligent business systems, testing ideas and deciding when a person needs to step in.",
+    description: "James Burchill’s field notes on building intelligent business systems for founders, testing ideas and deciding when a person needs to step in.",
     url: "https://vault.jamesburchill.com",
     repository: "https://github.com/jamesburchill/vault",
     copyrightYear: new Date().getFullYear(),

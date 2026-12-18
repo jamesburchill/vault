@@ -14,17 +14,19 @@ The Vault is my working notebook. A [field note](/field-notes/) starts with some
 
 ## What I’m Working On
 
-[The Programmable Business](https://theprogrammablebusiness.com/) asks how much of a business could run on decisions the owner has already made. [Because Drift Happens](https://becausedrifthappens.com/) asks how we’d notice if it started doing something else.
+My current intellectual focus is [The Programmable Business](https://theprogrammablebusiness.com/). It asks how much of a business could run on decisions the owner has already made. [Because Drift Happens](https://becausedrifthappens.com/) asks how we’d notice if it started doing something else.
 
 You’ll also find [essays](/essays/) on writing, judgement and life outside work. I keep original dates and mark substantive revisions so you can see when my thinking changes.
 
 ## The Work Behind the Writing
 
-I’m Principal & Systems Architect at [James Media Group](https://jamesmediagroup.ca/services/) and CTO at [Tooljar](https://tooljar.com/). [From the Workbench](/projects/) connects my writing with individual projects, from email reminders to remote monitoring.
+I’m Principal & Systems Architect at [James Media Group](https://jamesmediagroup.ca/services/) and CTO at [Tooljar](https://tooljar.com/). Through JMG, I help founders whose businesses have outgrown the way they work. I advise them on what to change, design the systems and help put them to work. The [Workbench](/projects/) connects these ideas to the things I’ve tried.
 
-I’ve also written three bestselling books and taught at Sheridan College and McMaster University. Writing, teaching, and building systems continue to inform the ideas I explore here.
+I’ve written three bestselling books and taught more than 35,000 learners worldwide. I’ve also taught at Sheridan College and McMaster University.
 
-You can find more about me at [James Burchill’s author site](https://jamesburchill.com/#about) or on [LinkedIn](https://www.linkedin.com/in/jamesburchill/).
+You can explore [my professional experience](https://jamesburchill.com/#selected-experience) or find me on [LinkedIn](https://www.linkedin.com/in/jamesburchill/).
+
+If you’d like to [tell me about a project](https://jamesmediagroup.ca/services/#contact), I’ll review your enquiry personally and invite you to a conversation if I think I can help.
 
 ## Finding Your Way Around
 

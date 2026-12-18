@@ -1,6 +1,6 @@
 ---
 title: The Vault | Field Notes by James Burchill
-description: Field notes from building intelligent business systems. James Burchill explores software, automation and the decisions people still need to make.
+description: Field notes from building intelligent business systems. James Burchill shares what he learns helping founders whose businesses have outgrown the way they work.
 featured_image: /assets/vault-social-2026-11-17.png
 featured_image_alt: "The Vault by James Burchill. Essays and field notes."
 permalink: /
@@ -19,7 +19,11 @@ permalink: /
   <a class="md-button" href="/reading-paths/">Start with a question</a>{% endif %}
 </div>
 
-I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepreneur and author. I build software and run businesses. This is where I write about the decisions I had to make, what surprised me and what I’d do differently next time.
+I’m [James Burchill](https://jamesburchill.com/). I build intelligent business systems for founders whose businesses have outgrown the way they work.
+
+Over four decades, I’ve built companies, led engineering teams, written software and taught people how to put technology to work.
+
+The Vault is my working notebook. This is where I write about the decisions I’ve had to make, what surprised me and what I’d do differently next time.
 
 ## What I’m Exploring Now
 
@@ -51,8 +55,12 @@ I’m [James Burchill](https://jamesburchill.com/), a systems architect, entrepr
 
 [Explore the project notes](/projects/) to see which decisions I tested, which I simulated and what remains an open question.
 
-## Commercial Enquiries
+## Working with me
 
-I consider selected projects through [James Media Group](https://jamesmediagroup.ca/services/). Tell me which decision is slowing you down.
+I take on selected consulting, systems architecture and implementation projects through [James Media Group](https://jamesmediagroup.ca/services/).
+
+Tell me a little about your business, what you’re trying to accomplish and what’s getting in the way. I personally review each enquiry and will invite you to a conversation if I think I can help.
+
+[Tell me about your project →](https://jamesmediagroup.ca/services/#contact)
 
 {% include "follow.njk" %}

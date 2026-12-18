@@ -60,11 +60,13 @@
   "image": {{ metaImage | json | safe }},
   "author": {
     "@type": "Person",
+    "@id": "https://jamesburchill.com/#person",
     "name": "James Burchill",
     "url": "https://jamesburchill.com/"
   },
   "publisher": {
     "@type": "Person",
+    "@id": "https://jamesburchill.com/#person",
     "name": "James Burchill",
     "url": "https://jamesburchill.com/"
   }{% if date %},
@@ -97,7 +99,7 @@
       <nav class="site-nav" aria-label="Primary">
         <a href="/reading-paths/">Start Here</a>
         <a href="/field-notes/">Field Notes</a>
-        <a href="/projects/">Projects</a>
+        <a href="/projects/">Workbench</a>
         <a href="/content/">Writing</a>
         <a href="/search/">Search</a>
         <a href="/about/">About the Vault</a>
@@ -124,6 +126,11 @@
           {% for project in relatedWork %}<p><a href="{{ project.url }}">{{ project.name }}</a> · {{ project.text }}</p>{% endfor %}
         </aside>
         {% endif %}
+        <aside class="work-links" aria-label="About James Burchill">
+          <h2>About James Burchill</h2>
+          <p>James builds intelligent business systems for founders whose businesses have outgrown the way they work. He is Principal &amp; Systems Architect at James Media Group, CTO at Tooljar and a three-time bestselling author.</p>
+          <p><a href="https://jamesburchill.com/">More about James</a> · <a href="https://jamesmediagroup.ca/services/">Consulting and services</a></p>
+        </aside>
         {% include "follow.njk" %}
         {% else %}{{ content | safe }}{% endif %}
         {% if page.inputPath | isVaultArticle %}

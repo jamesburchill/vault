@@ -1,18 +1,31 @@
 ---
 title: From the Workbench
-description: Connect James Burchill’s writing to the project notes, experiments and frameworks behind it.
+description: Explore The Programmable Business, Because Drift Happens, consulting and systems architecture, and James Burchill’s engineering experiments.
 permalink: /projects/
 ---
 <h1>From the Workbench</h1>
-<p>Sometimes I start with a question and end up writing software. Sometimes the software gives me a better question. These notes describe the work at the time. They make no offer of access, support or source code.</p>
-<nav class="browse-links" aria-label="Jump to a project">{% for p in workProjects %}<a href="#{{ p.id }}">{{ p.name }}</a>{% endfor %}</nav>
-{% for p in workProjects %}
+<p>Sometimes I start with a question and end up writing software. Sometimes the software gives me a better question.</p>
+<nav class="browse-links" aria-label="Workbench sections">
+{% for p in workProjects %}{% if not p.historical %}<a href="#{{ p.id }}">{% if p.id == "jmg" %}Consulting and systems architecture{% else %}{{ p.name }}{% endif %}</a>{% endif %}{% endfor %}
+<a href="#experiments">Engineering experiments and prototypes</a>
+</nav>
+{% macro project(p) %}
 <section id="{{ p.id }}">
-<h2>{{ p.name }}</h2>
+{% if p.historical %}<h3>{{ p.name }}</h3>
+{% elif p.id == "jmg" %}<h2>Consulting and systems architecture</h2>
+<p>Through <a href="https://jamesmediagroup.ca/services/">James Media Group</a>, I help founders decide where to invest in technology, connect systems and build software around the way their teams work.</p>
+{% else %}<h2>{{ p.name }}</h2>{% endif %}
 <p>{{ p.text }}</p>
 {% set notes = collections.vaultContent | inProject(p.id) %}
 {% if notes.length %}<ul>{% for item in notes %}<li><a href="{{ item.url }}">{{ item.data.title }}</a></li>{% endfor %}</ul>{% endif %}
 {% if p.id == "programmable-business" %}<p><a href="/subjects/programmable-business/">Browse the complete Vault collection</a></p>{% endif %}
-{% if not p.historical %}<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>{% endif %}
+{% if p.id == "jmg" %}<p><a href="{{ p.url }}">Tell me about your project →</a></p>
+{% elif not p.historical %}<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>{% endif %}
 </section>
-{% endfor %}
+{% endmacro %}
+{% for p in workProjects %}{% if not p.historical %}{{ project(p) }}{% endif %}{% endfor %}
+<section id="experiments">
+<h2>Engineering experiments and prototypes</h2>
+<p>These notes describe the work at the time. They make no offer of access, support or source code.</p>
+{% for p in workProjects %}{% if p.historical %}{{ project(p) }}{% endif %}{% endfor %}
+</section>
