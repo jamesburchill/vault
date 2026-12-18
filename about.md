@@ -36,4 +36,4 @@ Choose a [reading path](/reading-paths/), [search for a subject](/search/), or [
 
 The site is intentionally simple. Articles have stable addresses, and each offers its Markdown source and a provenance record. Feeds and machine-readable files are available in the footer for readers and tools that need them.
 
-Provenance helps establish a page’s origin and integrity; readers still need to assess its argument and evidence. Publishing details are documented in the [repository README](https://github.com/jamesburchill/vault#readme).
+Provenance helps establish a page’s origin and integrity; readers still need to assess its argument and evidence. Publishing details are documented in the [repository README](https://github.com/jamesburchill/vault/blob/main/README.md).
