@@ -23,7 +23,7 @@
 
   const tokenize = (value) =>
     normalize(value)
-      .split(/[^a-z0-9]+/)
+      .split(/[^\p{L}\p{N}]+/u)
       .filter(Boolean);
 
   const escapeHtml = (value) =>
@@ -83,166 +83,144 @@
     ].join(" "));
   };
 
-  const scoreItem = (item, query, queryTokens) => {
-    const haystack = searchableText(item);
-    if (!queryTokens.every((token) => haystack.includes(token))) {
-      return 0;
-    }
+  const more = root.querySelector("[data-more]");
+  const { subject, format, year, sort } = form.elements;
+  const params = new URLSearchParams(location.search);
+  input.value = params.get("q") || "";
+  const pageSize = 15;
+  let limit = pageSize;
 
-    const title = normalize(item.title);
-    const summary = normalize(item.summary);
-    const slug = normalize(item.slug);
-    const date = normalize(item.date_published);
-    const topics = normalize((item.topics || []).join(" "));
+  // Keep article markup inert. Insert spaces at block boundaries before extracting text.
+  const articleText = (html) => {
+    const template = document.createElement("template");
+    template.innerHTML = html;
+    template.content.querySelectorAll("script,style,noscript,iframe,svg,template,[hidden]").forEach(node => node.remove());
+    template.content.querySelectorAll("h1,h2,h3,h4,h5,h6,p,li,br,div,td,th,pre,blockquote,figcaption,hr")
+      .forEach(node => node.after(" "));
+    return template.content.textContent.replace(/\s+/g, " ").trim();
+  };
 
+  const scoreItem = (item, query, tokens) => {
+    if (!tokens.every(token => item.words.has(token))) return 0;
     let score = 1;
-
-    if (title.includes(query)) {
-      score += 120;
+    for (const [field, weight] of item.fields) {
+      if (field.includes(query)) score += weight * 3;
+      for (const token of tokens) if (field.includes(token)) score += weight;
     }
-    if (topics.includes(query)) {
-      score += 70;
-    }
-    if (summary.includes(query)) {
-      score += 35;
-    }
-    if (slug.includes(query)) {
-      score += 20;
-    }
-
-    queryTokens.forEach((token) => {
-      if (title.includes(token)) {
-        score += 30;
-      }
-      if (topics.includes(token)) {
-        score += 18;
-      }
-      if (summary.includes(token)) {
-        score += 10;
-      }
-      if (slug.includes(token)) {
-        score += 8;
-      }
-      if (date.includes(token)) {
-        score += 5;
-      }
-    });
-
     return score;
   };
 
-  const setStatus = (message) => {
-    status.textContent = message;
-  };
-
-  const updateUrl = (query) => {
-    const url = new URL(window.location.href);
-    if (query) {
-      url.searchParams.set("q", query);
-    } else {
-      url.searchParams.delete("q");
+  const excerpt = (item, query, tokens) => {
+    if (!tokens.length) return escapeHtml(item.summary);
+    const body = item.body;
+    const folded = normalize(body);
+    const phrase = folded.indexOf(query);
+    const words = body.matchAll(/[\p{L}\p{N}]+/gu);
+    let first = -1;
+    for (const word of words) {
+      if (tokens.includes(normalize(word[0]))) {
+        first = word.index;
+        break;
+      }
     }
-    window.history.replaceState({}, "", url);
-  };
-
-  const renderResults = (matches, query) => {
-    results.innerHTML = "";
-
-    if (!query) {
-      setStatus(`Search ${state.items.length} published article${state.items.length === 1 ? "" : "s"}.`);
-      return;
-    }
-
-    if (!matches.length) {
-      setStatus(`No results for "${query}".`);
-      return;
-    }
-
-    setStatus(`${matches.length} result${matches.length === 1 ? "" : "s"} for "${query}".`);
-
-    results.innerHTML = matches
-      .slice(0, 25)
-      .map(({ item }) => {
-        const topics = (item.topics || [])
-          .map((topic) => `<span>${escapeHtml(topic)}</span>`)
-          .join("");
-        const date = displayDate(item.date_published);
-
-        return `
-          <li class="search-result">
-            <h2><a href="${escapeHtml(localUrl(item.url))}">${escapeHtml(item.title || item.slug)}</a></h2>
-            <p class="search-result__meta">${escapeHtml(date)}${date && item.type ? " · " : ""}${escapeHtml(item.type || "")}</p>
-            ${item.summary ? `<p>${escapeHtml(item.summary)}</p>` : ""}
-            ${topics ? `<div class="search-result__topics" aria-label="Topics">${topics}</div>` : ""}
-          </li>
-        `;
-      })
-      .join("");
+    if (first < 0) return escapeHtml(item.summary);
+    const centre = tokens.length > 1 && phrase >= 0 ? phrase : first;
+    const start = centre > 85 ? Math.max(centre - 85, body.lastIndexOf(" ", centre - 65) + 1) : 0;
+    const end = body.indexOf(" ", start + 205);
+    const text = body.slice(start, end < 0 || end > start + 255 ? start + 255 : end);
+    // Escape each part before adding the only markup we display from an excerpt.
+    return (start ? "… " : "") + text.split(/([\p{L}\p{N}]+)/u).map(part =>
+      tokens.includes(normalize(part)) ? "<mark>" + escapeHtml(part) + "</mark>" : escapeHtml(part)
+    ).join("") + (start + text.length < body.length ? " …" : "");
   };
 
   const runSearch = () => {
-    const query = input.value.trim();
-    const normalizedQuery = normalize(query);
-    const queryTokens = tokenize(query);
-
-    updateUrl(query);
-
-    if (!state.index) {
-      setStatus("Search index is still loading.");
+    if (!state.index) return;
+    const query = normalize(input.value.trim());
+    const tokens = [...new Set(tokenize(query))];
+    const url = new URL(location.href);
+    for (const [key, value] of new FormData(form)) {
+      if (value.trim()) url.searchParams.set(key, value.trim());
+      else url.searchParams.delete(key);
+    }
+    if (url.href !== location.href) history.replaceState(null, "", url);
+    const active = query || subject.value || format.value || year.value;
+    form.querySelector(".search-reset").hidden = !active && !sort.value;
+    results.replaceChildren();
+    more.hidden = true;
+    const warning = state.partial ? "Article text is unavailable. Searching metadata only. " : "";
+    if (!active) {
+      status.textContent = warning + `Search ${state.items.length} published articles.`;
       return;
     }
 
-    if (!queryTokens.length) {
-      renderResults([], "");
-      return;
-    }
+    const matches = state.items.filter(item =>
+      (!subject.value || item.subjects.includes(subject.value)) &&
+      (!format.value || item.content_type === format.value) &&
+      (!year.value || item.date_published.startsWith(year.value))
+    ).map(item => ({ item, score: query ? scoreItem(item, query, tokens) : 1 }))
+      .filter(match => match.score && (!query || tokens.length))
+      .sort((a, b) => (sort.value === "date" ? 0 : b.score - a.score) ||
+        b.item.date_published.localeCompare(a.item.date_published));
 
-    const matches = state.items
-      .map((item) => ({
-        item,
-        score: scoreItem(item, normalizedQuery, queryTokens)
-      }))
-      .filter((match) => match.score > 0)
-      .sort((a, b) => {
-        if (b.score !== a.score) {
-          return b.score - a.score;
-        }
-        return String(b.item.date_published || "").localeCompare(String(a.item.date_published || ""));
-      });
-
-    renderResults(matches, query);
+    status.textContent = warning + (matches.length
+      ? `${matches.length} result${matches.length === 1 ? "" : "s"}.`
+      : "No results. Try fewer words or clear a filter.");
+    results.innerHTML = matches.slice(0, limit).map(({item}) => `
+      <li class="search-result">
+        <h2><a href="${escapeHtml(localUrl(item.url))}">${escapeHtml(item.title || item.slug)}</a></h2>
+        <p class="search-result__meta">${escapeHtml(displayDate(item.date_published))} · ${escapeHtml(item.content_type)}</p>
+        <p>${excerpt(item, query, tokens)}</p>
+      </li>`).join("");
+    more.hidden = matches.length <= limit;
   };
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
+  const refresh = () => {
+    limit = pageSize;
     runSearch();
+  };
+  form.addEventListener("submit", event => { event.preventDefault(); refresh(); });
+  form.addEventListener("input", refresh);
+  form.addEventListener("reset", () => setTimeout(() => { refresh(); input.focus(); }, 0));
+  more.addEventListener("click", () => {
+    const next = limit;
+    limit += pageSize;
+    runSearch();
+    results.children[next]?.querySelector("a").focus();
   });
 
-  input.addEventListener("input", runSearch);
+  const load = async path => {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(path + " returned " + response.status);
+    return response.json();
+  };
 
-  fetch("/search-index.json", {
-    headers: {
-      Accept: "application/json"
-    }
-  })
-    .then((response) => {
-      if (!response.ok) {
-        throw new Error(`Search index request failed with ${response.status}`);
+  Promise.all([load("/search-index.json"), load("/full-text-index.json").catch(() => null)])
+    .then(([index, full]) => {
+      const bodies = new Map((full?.items || []).map(item => [item.url, item.content_html]));
+      state.homeUrl = new URL(index.home_page_url);
+      state.items = index.items.filter(item => item.slug !== "test-for-2025").map(item => {
+        const html = bodies.get(item.url);
+        if (!html) state.partial = true;
+        const body = articleText(html || "");
+        const metadata = searchableText(item);
+        const fields = [
+          [normalize(item.title), 12], [normalize(item.projects.join(" ")), 9],
+          [normalize(item.summary), 5], [metadata, 2], [normalize(body), 1]
+        ];
+        return { ...item, body, fields, words: new Set(tokenize(metadata + " " + body)) };
+      });
+      const years = new Set(state.items.map(item => item.date_published.slice(0, 4)));
+      for (const value of [...years].sort().reverse()) year.add(new Option(value, value));
+      for (const select of [subject, format, year, sort]) {
+        const value = params.get(select.name);
+        if ([...select.options].some(option => option.value === value)) select.value = value;
       }
-      return response.json();
-    })
-    .then((index) => {
       state.index = index;
-      state.items = Array.isArray(index.items) ? index.items : [];
-      state.homeUrl = index.home_page_url ? new URL(index.home_page_url) : null;
-
-      const params = new URLSearchParams(window.location.search);
-      const query = params.get("q") || "";
-      input.value = query;
       runSearch();
     })
-    .catch((error) => {
+    .catch(error => {
       console.error(error);
-      setStatus("Search is unavailable because the index could not be loaded.");
+      status.textContent = "Search is unavailable. Please reload or browse Writing.";
     });
 })();

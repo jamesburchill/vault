@@ -16,10 +16,10 @@ GitHub Pages enforces HTTPS for `vault.jamesburchill.com`; keep this setting ena
 
 ## Source Layout
 
-- `index.md` controls the public homepage and selected starting points.
-- `reading-paths.md` provides curated routes by interest; the homepage and content index link to these sections.
+- `index.md` puts search, the six subjects, the latest three articles and subscription links on the homepage.
+- `reading-paths.md` holds the six reading paths, current questions and featured collections.
 - `governing-intelligent-systems.md` remains the deeper guide to the governance theme.
-- `search.md` controls `/search/`, the client-side search page powered by `/search-index.json`.
+- `search.md` controls `/search/`, the client-side search page powered by `/search-index.json` and `/full-text-index.json`.
 - `about.md` controls `/about/`.
 - `content/YYYY/MM/*.md` contains dated articles, notes, and source material.
 - `assets/YYYY/MM/` contains images and supporting files for dated content.
@@ -86,7 +86,7 @@ Markdown files in `content/YYYY/MM/` are canonical. JSON, RSS, `llms.txt`, and s
 
 Generated public artefacts include:
 
-- `/search/` for in-site search over published article metadata.
+- `/search/` for ranked article and metadata search with highlighted excerpts, subject, format and year filters, and optional newest-first ordering. The homepage submits `q` here. Only the search page loads the indexes. The reader interface excludes `test-for-2025` while preserving the shared feeds.
 - `/search-index.json` for lightweight search, AI, and discovery metadata.
 - `/full-text-index.json` for the public MCP library: published article bodies
   (rendered HTML without the site layout), metadata, canonical URLs, explicit
@@ -108,7 +108,7 @@ The generated JSON is not maintained by hand. Run `make build` or `npm run build
 
 After changing the full-text feed, run `node scripts/validate-full-text-index.mjs`
 after the build. Publish and verify this feed before deploying an MCP version
-that depends on it; the lightweight website search remains independent.
+that depends on it. Check a body-only match on the website as well.
 
 ## Provenance
 

@@ -64,4 +64,16 @@ If you’ve got a particular problem in mind, try one of these routes.
 2. [Testing 90-Minute Focus Blocks Against Pomodoro](/content/2024/10/why-the-90-minute-focus-cycle-beats-the-pomodoro-technique-for-deep-work/) gives a popular productivity rule a fair test.
 3. [Writing for Search and AI Systems](/content/2025/05/the-evolution-of-search-from-keywords-to-context-and-the-rise-of-aiso/) looks at what a writer can actually promise.
 
+## What I’m Exploring Now
+
+- [Could I take Tuesday off?](/content/2026/12/building-my-first-programmable-business/) Which decisions could the business make while I’m out for breakfast?
+- [How do you spot something that didn’t happen?](/content/2026/12/drift-as-a-trigger-for-action/) A customer sent a receipt ten minutes ago. Where’s the spreadsheet entry?
+- [How much authority should an AI assistant have?](/content/2026/12/who-gives-an-autonomous-business-permission/) A $20 credit is a surprisingly good place to start.
+
+## Featured Collections
+
+- [The Programmable Business](https://theprogrammablebusiness.com/#essays) — Ten essays about taking the decisions in an owner’s head and writing them down precisely enough to run a business.
+- [Because Drift Happens](https://becausedrifthappens.com/) — How small exceptions become the way things work. [Governing Intelligent Systems](/governing-intelligent-systems/) takes the idea into software.
+- [Inside the Architecture](/content/2026/07/why-deployment-should-be-boring/) — Seven engineering decisions and what they mean for the people who depend on them.
+
 [Search the Vault](/search/) or [browse the complete archive](/content/).
