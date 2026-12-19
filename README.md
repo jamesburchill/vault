@@ -327,8 +327,10 @@ on warm ivory. Earlier sharing assets remain available. Article-specific feature
 are not assumed to match the default card. Image alt metadata uses
 `featured_image_alt` when supplied, otherwise the page title.
 
-Favicons use `assets/vault-favicon.svg` and the square 512 × 512 PNG fallback,
-`assets/vault-favicon.png`. The existing on-page logo assets remain in place.
+The Vault uses local copies of James Burchill’s maker’s mark from jamesburchill.com.
+The header uses `assets/jb-monogram.svg`. The browser selects the 64 × 64
+`assets/favicon-light.png` or `assets/favicon-dark.png` according to the preferred
+colour scheme. The rampant lion represents JMG.
 
 ## Sharing and favicon verification — November 4, 2026
 
