@@ -6,10 +6,6 @@ featured_image_alt: "The Vault by James Burchill. Essays and field notes."
 permalink: /
 ---
 
-<div class="home-masthead">
-  <img src="/assets/theVault.png" alt="The Vault" width="400" height="150">
-</div>
-
 # Field Notes from Building Intelligent Business Systems
 
 <div class="button-row">
