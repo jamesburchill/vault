@@ -104,4 +104,6 @@ Some people will download the software, get exactly what they need and never spe
 
 The conversation I'd like to have starts with someone saying, "James, we knew on Wednesday that order was going to be late. How the hell did we manage to surprise the customer on Friday?"
 
+My bet is that as software becomes a commodity, the most valuable thing I can do for that owner is figure out what needs to happen on Wednesday.
+
 That's where I'm placing my chips.
