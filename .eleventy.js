@@ -425,6 +425,8 @@ module.exports = function (eleventyConfig) {
       return content;
     }
 
+    // Pages serves the same error document at arbitrary URL depths.
+    if (this.page.url === "/404.html") return content;
     return rewriteRootRelativeUrls(content, this.page.url);
   });
 

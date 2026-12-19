@@ -23,6 +23,12 @@ for (const file of fs.readdirSync('_site', { recursive: true }).filter(p => p.en
   }
 }
 assert.ok(styledPages > 112, 'Expected shared stylesheet on articles and navigation pages');
+const missing = read("404.html");
+assert.ok(!missing.includes("theVault.png"));
+assert.ok(missing.includes('src="/assets/jb-monogram.svg"'));
+for (const [, target] of missing.matchAll(/(?:href|src)="([^"]+)"/g)) {
+  assert.equal(new URL(target, origin + "/missing/deep/page/").href, new URL(target, origin + "/").href);
+}
 const index = JSON.parse(read('search-index.json')).items;
 const full = JSON.parse(read('full-text-index.json')).items;
 const feed = JSON.parse(read('feeds/vault.json')).items;
