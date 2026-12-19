@@ -49,7 +49,7 @@ The Vault is my working notebook. This is where I write about the decisions I’
 
 ## From the Workbench
 
-[Explore the project notes](/projects/) to see which decisions I tested, which I simulated and what remains an open question.
+You can [run my open-source software](/projects/#open-source) or [explore the Workbench](/projects/) to see what I tested, what I simulated and what I’m still trying to figure out.
 
 ## Working with me
 

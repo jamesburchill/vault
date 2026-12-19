@@ -6,7 +6,9 @@ permalink: /reading-paths/
 
 # Start with a Question
 
-If you’d like to see what I’ve been working on, start with [Field Notes](/field-notes/). If you’ve got a particular problem in mind, try one of these routes.
+If you’d like to see what I’ve been working on, start with [Field Notes](/field-notes/). Want to run the software yourself? [Explore the open-source projects](/projects/#open-source) for installation instructions, source code and the notes behind each product.
+
+If you’ve got a particular problem in mind, try one of these routes.
 
 <nav class="browse-links" aria-label="Reading paths">{% for subject in subjects %}<a href="#{{ subject.pathAnchor or subject.id }}">{{ subject.title }}</a>{% endfor %}</nav>
 

@@ -258,7 +258,7 @@ a topic, check the subject list and update the curated paths when appropriate.
 can specify `content_type` (Field Note, Essay, Experiment, Practical Guide or Case Study)
 and an optional `projects` list of IDs from `scripts/editorial.cjs`, for example
 `projects: [rememberthis]`. These appear in search, the Workbench at `/projects/` and
-article links. Historical overrides live in the same module. The default format
+article links. The same module supplements front matter with related project IDs for existing articles. The default format
 is Essay. The noindex test placeholder stays out of subject and format listings.
 Keep unpublished drafts outside the public repository. For local draft previews
 that must never emit a page, use `status: draft` and `permalink: false`.
@@ -305,9 +305,11 @@ Use **James Burchill** for the author and **The Vault** for the writing destinat
 **Writing** names the Vault’s `/content/` index, not a separate publication.
 The author site introduces James and his work; the Vault holds essays, field notes,
 practical guides and resources. Because Drift Happens is the drift/governance
-framework, Governing Intelligent Systems is a reading guide within the Vault,
-and Driftinel is an independent managed service operating in an invite-only
-pilot. It is not generally available.
+framework and Governing Intelligent Systems is a reading guide within the Vault.
+The Workbench opens with self-hosted, open-source editions of Bookkeeper Bound,
+RememberThis.Email and Driftinel at `/projects/#open-source`. Keep product sites
+and public repositories in `scripts/editorial.cjs`. Telemetry Sentinel remains
+under engineering experiments and prototypes.
 
 Use lowercase HTTPS URLs with trailing slashes for cross-site page links:
 `https://jamesburchill.com/`, `https://vault.jamesburchill.com/`,

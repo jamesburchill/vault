@@ -20,7 +20,9 @@ You’ll also find [essays](/essays/) on writing, judgement and life outside wor
 
 ## The Work Behind the Writing
 
-I’m Principal & Systems Architect at [James Media Group](https://jamesmediagroup.ca/services/) and CTO at [Tooljar](https://tooljar.com/). Through JMG, I help founders whose businesses have outgrown the way they work. I advise them on what to change, design the systems and help put them to work. The [Workbench](/projects/) connects these ideas to the things I’ve tried.
+I’m Principal & Systems Architect at [James Media Group](https://jamesmediagroup.ca/services/) and CTO at [Tooljar](https://tooljar.com/). Through JMG, I help founders whose businesses have outgrown the way they work. I advise them on what to change, design the systems and help put them to work.
+
+Some of my experiments grew into software you can run yourself. On the [Workbench](/projects/#open-source), you’ll find the code for Bookkeeper Bound, RememberThis.Email and Driftinel, along with the stories behind them.
 
 I’ve written three bestselling books and taught more than 35,000 learners worldwide. I’ve also taught at Sheridan College and McMaster University.
 

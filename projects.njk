@@ -1,31 +1,49 @@
 ---
 title: From the Workbench
-description: Explore The Programmable Business, Because Drift Happens, consulting and systems architecture, and James Burchill’s engineering experiments.
+description: Explore open-source software, The Programmable Business, Because Drift Happens, engineering experiments and consulting with James Burchill.
 permalink: /projects/
 ---
 <h1>From the Workbench</h1>
 <p>Sometimes I start with a question and end up writing software. Sometimes the software gives me a better question.</p>
 <nav class="browse-links" aria-label="Workbench sections">
-{% for p in workProjects %}{% if not p.historical %}<a href="#{{ p.id }}">{% if p.id == "jmg" %}Consulting and systems architecture{% else %}{{ p.name }}{% endif %}</a>{% endif %}{% endfor %}
+<a href="#open-source">Open-source software</a>
+<a href="#programmable-business">The Programmable Business</a>
+<a href="#drift">Because Drift Happens</a>
 <a href="#experiments">Engineering experiments and prototypes</a>
+<a href="#jmg">Consulting and systems architecture</a>
 </nav>
+{% set announcement = "/content/2026/12/why-i-open-sourced-all-three-jmg-products/" %}
 {% macro project(p) %}
 <section id="{{ p.id }}">
-{% if p.historical %}<h3>{{ p.name }}</h3>
+{% if p.historical or p.repository %}<h3>{{ p.name }}</h3>
 {% elif p.id == "jmg" %}<h2>Consulting and systems architecture</h2>
 <p>Through <a href="https://jamesmediagroup.ca/services/">James Media Group</a>, I help founders decide where to invest in technology, connect systems and build software around the way their teams work.</p>
 {% else %}<h2>{{ p.name }}</h2>{% endif %}
 <p>{{ p.text }}</p>
+{% if p.repository %}
+<p><a href="{{ p.website }}">Visit {{ p.name }} ↗</a> · <a href="{{ p.repository }}">Source code on GitHub ↗</a></p>
+{% endif %}
 {% set notes = collections.vaultContent | inProject(p.id) %}
-{% if notes.length %}<ul>{% for item in notes %}<li><a href="{{ item.url }}">{{ item.data.title }}</a></li>{% endfor %}</ul>{% endif %}
+{% if notes.length %}<ul>
+{% for item in notes %}{% if item.url != announcement %}
+<li><a href="{{ item.url }}">{{ item.data.title }}</a></li>
+{% endif %}{% endfor %}
+</ul>{% endif %}
 {% if p.id == "programmable-business" %}<p><a href="/subjects/programmable-business/">Browse the complete Vault collection</a></p>{% endif %}
 {% if p.id == "jmg" %}<p><a href="{{ p.url }}">Tell me about your project →</a></p>
-{% elif not p.historical %}<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>{% endif %}
+{% elif not p.historical and not p.repository %}<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>{% endif %}
 </section>
 {% endmacro %}
-{% for p in workProjects %}{% if not p.historical %}{{ project(p) }}{% endif %}{% endfor %}
+<section id="open-source">
+<h2>Open-source software</h2>
+<p>I built these three tools at James Media Group. You can run them on your own system, read the code and adapt it to your needs. All three are available under the Apache 2.0 licence.</p>
+<p><strong><a href="{{ announcement }}">Why I Open-Sourced All Three JMG Products</a></strong></p>
+{% for p in workProjects %}{% if p.repository %}{{ project(p) }}{% endif %}{% endfor %}
+</section>
+{% for p in workProjects %}{% if not p.historical and not p.repository and p.id != "jmg" %}{{ project(p) }}{% endif %}{% endfor %}
 <section id="experiments">
 <h2>Engineering experiments and prototypes</h2>
 <p>These notes describe the work at the time. They make no offer of access, support or source code.</p>
 {% for p in workProjects %}{% if p.historical %}{{ project(p) }}{% endif %}{% endfor %}
 </section>
+{% for p in workProjects %}{% if p.id == "jmg" %}{{ project(p) }}{% endif %}{% endfor %}

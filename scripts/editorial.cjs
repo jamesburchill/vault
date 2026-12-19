@@ -23,9 +23,9 @@ const projects = [
   { id: "programmable-business", name: "The Programmable Business", url: "https://theprogrammablebusiness.com/#essays", text: "Read all ten essays in order and try the interactive examples." },
   { id: "drift", name: "Because Drift Happens", url: "https://becausedrifthappens.com/", text: "Explore the gap between what you expected and what actually happened." },
   { id: "jmg", name: "James Media Group", url: "https://jamesmediagroup.ca/services/#contact", text: "Tell me about your business, what you want to change and what’s getting in the way. I review each project enquiry personally and invite a conversation when there’s a good fit." },
-  { id: "rememberthis", name: "RememberThis.Email", historical: true, url: "/projects/#rememberthis", text: "Engineering pilot. Could a change to one reminder leave another untouched?" },
-  { id: "bookkeeper-bound", name: "Bookkeeper Bound", historical: true, url: "/projects/#bookkeeper-bound", text: "Simulated examples explore expense records, missing evidence and permission to act." },
-  { id: "driftinel", name: "Driftinel", historical: true, url: "/projects/#driftinel", text: "Project context for the question of how to recognize an unfulfilled commitment." },
+  { id: "bookkeeper-bound", name: "Bookkeeper Bound", url: "/projects/#bookkeeper-bound", website: "https://bookkeeperbound.com/", repository: "https://github.com/jamesburchill/bookkeeper-bound-public", text: "Open-source software that reads receipts and invoices so you can check each expense against the original and export approved entries to Excel." },
+  { id: "rememberthis", name: "RememberThis.Email", url: "/projects/#rememberthis", website: "https://rememberthis.email/", repository: "https://github.com/jamesburchill/rememberthis-email-public", text: "An open-source reminder service. Send it an email with what you want to remember and when. It asks for clarification if the date is unclear." },
+  { id: "driftinel", name: "Driftinel", url: "/projects/#driftinel", website: "https://driftinel.com/", repository: "https://github.com/jamesburchill/driftinel-public", text: "Open-source software that tracks commitments in correspondence and flags promises that need attention. You can trace each one back to the original message." },
   { id: "telemetry", name: "Telemetry Sentinel", historical: true, url: "/projects/#telemetry", text: "Project context for the difference between a normal reading and a missing one." },
 ];
 const extraSubjects = {
@@ -82,6 +82,7 @@ const types = {
   "the-power-of-marketing-automation-never-lose-a-lead-again": "Practical Guide",
 };
 const relatedProjects = {
+  "why-i-open-sourced-all-three-jmg-products": ["bookkeeper-bound", "rememberthis", "driftinel"],
   "building-my-first-programmable-business": ["rememberthis"],
   "who-gives-an-autonomous-business-permission": ["bookkeeper-bound"],
   "business-as-code": ["bookkeeper-bound"],
@@ -103,7 +104,8 @@ function formatFor({slug, content_type}) {
   if (!format) throw new Error("Unknown content_type for " + slug);
   return format;
 }
-function projectsFor({slug, projects: ids = relatedProjects[slug] || []}) {
+function projectsFor({slug, projects: declared = []}) {
+  const ids = [...new Set([...declared, ...(relatedProjects[slug] || [])])];
   return ids.map(id => {
     const project = projects.find(p => p.id === id);
     if (!project) throw new Error("Unknown project for " + slug);
