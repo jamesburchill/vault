@@ -32,7 +32,7 @@ I ask my AI a question. It comes back with an answer and a question for the othe
 
 He reads my message and gives it to his AI.
 
-Then we do the whole bloody thing in reverse.
+Then we do the whole thing in reverse.
 
 Somewhere in there, two reasonably experienced software developers have found gainful employment as a messaging service.
 
