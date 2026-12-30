@@ -21,7 +21,7 @@ permalink: /projects/
 <p>Through <a href="https://jamesmediagroup.ca/services/">James Media Group</a>, I help founders decide where to invest in technology, connect systems and build software around the way their teams work.</p>
 {% else %}<h2>{{ p.name }}</h2>{% endif %}
 {% if p.id == "programmable-business" %}
-<p><strong>Exploring.</strong> In <a href="https://theprogrammablebusiness.com/#lab">The Programmable Business Lab</a>, I use three simulated businesses to test when software should make a decision and when it should ask.</p>
+<p><strong>Exploring.</strong> In <a href="https://theprogrammablebusiness.com/">The Programmable Business Lab</a>, I use three simulated businesses to test when software should make a decision and when it should ask.</p>
 {% else %}
 <p><strong>{% if p.repository %}Open source. {% elif p.historical %}Archived notes. {% elif p.id == "drift" %}Published. {% endif %}</strong>{{ p.text }}</p>
 {% endif %}
@@ -36,6 +36,7 @@ permalink: /projects/
 </ul>{% endif %}
 {% if p.id == "programmable-business" %}<p><a href="/subjects/programmable-business/">Browse the complete Vault collection</a></p>{% endif %}
 {% if p.id == "jmg" %}<p><a href="{{ p.url }}">Tell me about your project →</a></p>
+{% elif p.id == "programmable-business" %}<p><a href="{{ p.url }}">Read the thinking behind the Lab ↗</a></p>
 {% elif not p.historical and not p.repository %}<p><a href="{{ p.url }}">Visit {{ p.name }} ↗</a></p>{% endif %}
 </section>
 {% endmacro %}
