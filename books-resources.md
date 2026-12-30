@@ -14,7 +14,13 @@ A free illustrated fable about luck, skill and the stories we sell. Pip finds an
 
 [Read about the book and download the free PDF](https://jamesburchill.com/blind-squirrel-method/). No signup required.
 
+## The One-Person Software Company
+
+In [Edition 001, the Founding Edition](https://1personsoftwarecompany.com/), I show how I use AI to run a one-person software company. You can request a notice when this self-paced edition is available. That notice is separate from Vault updates.
+
 ## Learning Materials
+
+Already learning with me? [Sign in to your James Training library](https://jamestraining.com/library/).
 
 - [Reading Paths](/reading-paths/) -- Selected writing on AI, architecture, business and judgement, with introductions to help you choose a starting point.
 - [Governing Intelligent Systems](/governing-intelligent-systems/) -- A technical guide to drift, governance and the control surfaces of intelligent systems.
