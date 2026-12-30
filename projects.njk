@@ -1,6 +1,6 @@
 ---
 title: From the Workbench
-description: Explore open-source software, The Programmable Business, Because Drift Happens, engineering experiments and consulting with James Burchill.
+description: Explore open-source software, The Programmable Business, Because Drift Happens, engineering experiments and technical proposals by James Burchill.
 permalink: /projects/
 ---
 <h1>From the Workbench</h1>
@@ -10,7 +10,8 @@ permalink: /projects/
 <a href="#programmable-business">The Programmable Business</a>
 <a href="#drift">Because Drift Happens</a>
 <a href="#experiments">Engineering experiments and prototypes</a>
-<a href="#jmg">Consulting and systems architecture</a>
+<a href="#agent-addressable">Agent Addressable</a>
+<a href="#provenance">Verified Provenance</a>
 </nav>
 {% set announcement = "/content/2026/12/why-i-open-sourced-all-three-jmg-products/" %}
 {% macro project(p) %}
@@ -19,9 +20,13 @@ permalink: /projects/
 {% elif p.id == "jmg" %}<h2>Consulting and systems architecture</h2>
 <p>Through <a href="https://jamesmediagroup.ca/services/">James Media Group</a>, I help founders decide where to invest in technology, connect systems and build software around the way their teams work.</p>
 {% else %}<h2>{{ p.name }}</h2>{% endif %}
-<p>{{ p.text }}</p>
+{% if p.id == "programmable-business" %}
+<p><strong>Exploring.</strong> In <a href="https://theprogrammablebusiness.com/#lab">The Programmable Business Lab</a>, I use three simulated businesses to test when software should make a decision and when it should ask.</p>
+{% else %}
+<p><strong>{% if p.repository %}Open source. {% elif p.historical %}Archived notes. {% elif p.id == "drift" %}Published. {% endif %}</strong>{{ p.text }}</p>
+{% endif %}
 {% if p.repository %}
-<p><a href="{{ p.website }}">Visit {{ p.name }} ↗</a> · <a href="{{ p.repository }}">Source code on GitHub ↗</a></p>
+<p><a href="{{ p.repository }}">Source code on GitHub</a> · <a href="{{ p.website }}">Project website</a></p>
 {% endif %}
 {% set notes = collections.vaultContent | inProject(p.id) %}
 {% if notes.length %}<ul>
@@ -41,6 +46,14 @@ permalink: /projects/
 {% for p in workProjects %}{% if p.repository %}{{ project(p) }}{% endif %}{% endfor %}
 </section>
 {% for p in workProjects %}{% if not p.historical and not p.repository and p.id != "jmg" %}{{ project(p) }}{% endif %}{% endfor %}
+<section id="agent-addressable">
+<h2>Agent Addressable</h2>
+<p><strong>Published proposal.</strong> How can one assistant find another through a domain name? <a href="https://agentaddressable.com/">Read the proposal</a> or <a href="https://agentaddressable.com/handshake/v0.1/">explore the handshake</a>.</p>
+</section>
+<section id="provenance">
+<h2>Verified Provenance</h2>
+<p><strong>Published.</strong> Each article here has a record you can check against its source. <a href="/content/2026/05/verified-provenance-for-the-vault/">Read how it works</a> or <a href="/.well-known/provenance.json">inspect the records</a>.</p>
+</section>
 <section id="experiments">
 <h2>Engineering experiments and prototypes</h2>
 <p>These notes describe the work at the time. They make no offer of access, support or source code.</p>

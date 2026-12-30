@@ -98,12 +98,10 @@
       </a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/reading-paths/">Start Here</a>
-        <a href="/field-notes/">Field Notes</a>
-        <a href="/projects/">Workbench</a>
         <a href="/content/">Writing</a>
+        <a href="/projects/">Workbench</a>
         <a href="/search/">Search</a>
-        <a href="/about/">About the Vault</a>
-        <a href="https://jamesburchill.com/">James Burchill</a>
+        {% if subscription.url %}<a href="{{ subscription.url }}">Subscribe</a>{% endif %}
       </nav>
     </header>
 
@@ -126,11 +124,6 @@
           {% for project in relatedWork %}<p><a href="{{ project.url }}">{{ project.name }}</a> · {{ project.text }}</p>{% endfor %}
         </aside>
         {% endif %}
-        <aside class="work-links" aria-label="About James Burchill">
-          <h2>About James Burchill</h2>
-          <p>James builds intelligent business systems for founders whose businesses have outgrown the way they work. He is Principal &amp; Systems Architect at James Media Group, CTO at Tooljar and a three-time bestselling author.</p>
-          <p><a href="https://jamesburchill.com/">More about James</a> · <a href="https://jamesmediagroup.ca/services/">Consulting and services</a></p>
-        </aside>
         {% include "follow.njk" %}
         {% else %}{{ content | safe }}{% endif %}
         {% if page.inputPath | isVaultArticle %}
@@ -145,15 +138,17 @@
 
     <footer class="site-footer">
       <span>Copyright {{ site.copyrightYear }} ~ <a href="https://jamesburchill.com/">James Burchill</a></span>
-      <span>Markdown source is canonical.</span>
-      <a href="https://jamesburchill.com/mcp/">Connect your AI assistant</a>
+      <a href="/about/">About the Vault</a>
+      <a href="/field-notes/">Field Notes</a>
       <a href="/books-resources/">Books &amp; Resources</a>
-      <a href="/llms.txt">llms.txt</a>
-      <a href="/search-index.json">Search index</a>
-      <a href="/feeds/vault.json">JSON feed</a>
       <a href="/feeds/rss.xml">RSS</a>
-      <a href="/sitemap.xml">Sitemap</a>
-      <a href="/.well-known/provenance.json">Provenance</a>
+      <details><summary>Technical resources</summary>
+        <p>Markdown source is canonical.</p>
+        <a href="https://jamesburchill.com/mcp/">Connect your AI assistant</a> ·
+        <a href="/llms.txt">llms.txt</a> · <a href="/search-index.json">Search index</a> ·
+        <a href="/feeds/vault.json">JSON feed</a> · <a href="/sitemap.xml">Sitemap</a> ·
+        <a href="/.well-known/provenance.json">Provenance</a>
+      </details>
     </footer>
     <script>
       (() => {

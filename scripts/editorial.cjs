@@ -29,6 +29,7 @@ const projects = [
   { id: "telemetry", name: "Telemetry Sentinel", historical: true, url: "/projects/#telemetry", text: "Project context for the difference between a normal reading and a missing one." },
 ];
 const extraSubjects = {
+  "the-25-50-100-rule": ["writing-and-judgement"],
   "dont-copy-the-form-understand-the-principle": ["programmable-business"],
   "safer-experimentation-with-coding-agents-why-i-built-safeagent-ca": ["building-with-ai"],
   "when-institutions-drift-systems-emerge": ["drift-and-governance"],
